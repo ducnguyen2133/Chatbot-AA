@@ -92,7 +92,3 @@ rasa shell
 - Nếu clone repo mới: chạy `rasa train` nếu chưa có file model trong `models/`.
 - Dữ liệu tuyển sinh có thể cần cập nhật theo năm; xem `convert/` để tái tạo DB nếu bạn thay CSV nguồn.
 
-## Giấy phép
-
-- Mã widget trong `Chatbot-Widget/` tuân theo giấy phép kèm theo thư mục đó (LICENSE).
-- Phần Rasa/actions/domain do dự án quản lý — ghi rõ giấy phép nếu bạn phát hành công khai.
