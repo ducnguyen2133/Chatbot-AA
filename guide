@@ -1,6 +1,4 @@
 #.\venv\Scripts\activate
 # https://diemthi.tuyensinh247.com/de-an-tuyen-sinh/dai-hoc-cong-nghe-thong-tin-va-truyen-thong-dai-hoc-thai-nguyen-DTC.html#diem-thi-thpt
 # https://tuyensinh.ictu.edu.vn/ttts2024/
-# key deepseek-v3"sk-9a830583d13145b2bf0b337c88a68d43"
-# |||api gemini "AIzaSyCSj66xdsRzsniho2ONPsIkILwghPDJq8Q"|||
-# 
+# API keys: dùng biến môi trường / .env — không ghi key vào file trong repo.
