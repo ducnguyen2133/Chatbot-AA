@@ -1,0 +1,941 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hey
+    - hello
+    - hi
+    - hi a 
+    - hi e
+    - hello a 
+    - hello e
+    - alo 
+    - chào bạn
+    - chào b
+    - xin chào
+    - chào admin
+    - chào buổi sáng
+    - chào buổi chiều
+    - chào buổi tối
+    - xin chào bạn
+    - chào mừng
+    - chào hỏi
+    - chào
+
+- intent: goodbye
+  examples: |
+    - good by
+    - cee you later
+    - good night
+    - bye
+    - goodbye
+    - see you around
+    - bye bye
+    - see you later
+    - tạm biệt
+    - Tạm biệt
+    - see ya!
+
+- regex: major_name
+  examples: |
+    - (Thiết kế đồ họa|Quản trị kinh doanh số|Truyền thông đa phương tiện|Công nghệ truyền thông|Thương mại điện tử|Marketing số|Quản lý logistics và chuỗi cung ứng|Quản trị văn phòng|Khoa học máy tính AI Big Data|Mạng máy tính và truyền thông dữ liệu|Kỹ thuật phần mềm liên kết quốc tế|Hệ thống thông tin|Kỹ thuật phần mềm|Kỹ thuật máy tính|Công nghệ thông tin|Công nghệ thông tin chất lượng cao|Công nghệ thông tin quốc tế|An toàn thông tin|Công nghệ ô tô|Kỹ thuật điện, điện tử|Điện tử - viễn thông|Vi mạch bán dẫn|Tự động hóa|Cơ điện tử)
+
+- regex: user_point
+  examples: |
+    - \b\d+(\.\d+)?\b
+
+# - lookup: major_name
+#   examples: |
+#     - Thiết kế đồ họa
+#     - Quản trị kinh doanh số
+#     - Truyền thông đa phương tiện
+#     - Công nghệ truyền thông
+#     - Thương mại điện tử
+#     - Marketing số
+#     - Quản lý logistics và chuỗi cung ứng
+#     - Quản trị văn phòng
+#     - Khoa học máy tính AI Big Data
+#     - Mạng máy tính và truyền thông dữ liệu
+#     - Kỹ thuật phần mềm liên kết quốc tế
+#     - Hệ thống thông tin
+#     - Kỹ thuật phần mềm
+#     - Kỹ thuật máy tính
+#     - Công nghệ thông tin
+#     - Công nghệ thông tin chất lượng cao
+#     - Công nghệ thông tin quốc tế
+#     - An toàn thông tin
+#     - Công nghệ ô tô
+#     - Kỹ thuật điện, điện tử
+#     - Điện tử - viễn thông
+#     - Vi mạch bán dẫn
+#     - Tự động hóa
+#     - Cơ điện tử
+
+- lookup: industry_group
+  examples: |
+    - Công nghệ thông tin
+    - Kỹ thuật công nghệ số  
+    - Kinh tế - Quản trị số  
+    - Mỹ thuật - Truyền thông báo chí  
+    - Liên kết quốc tế - Chất lượng cao  
+
+- intent: ask_ability
+  examples: |
+    - bạn có thể làm những gì nhỉ
+    - b làm đc gì
+    - bạn có chức năng gì?
+    - giúp gì được tôi không?
+    - em có thể giúp gì cho anh?
+    - em biết làm gì?
+    - em hỗ trợ anh như thế nào?
+    - cho anh xem các chức năng của em
+    - các chức năng
+    - chức năng của bot
+    - bạn biết làm gì
+    - bạn biết làm gì nhỉ
+    - bot có thể giúp gì
+    - khả năng của bot là 
+    - bot giúp được gì cho tôi
+    - tôi muốn biết bot làm được gì
+    - bot có thể trả lời câu hỏi gì
+    - bot hỗ trợ những vấn đề nào
+    - bot có thể giải đáp thắc mắc gì
+    - bot có thể trả lời những gì
+    - bot giúp được những vấn đề gì
+    - hãy cho tôi biết bot làm được gì
+
+- intent: ask_major_course_code
+  examples: |
+    - mã ngành của ngành [Thiết kế đồ họa](major_name) là gì?
+    - cho tôi biết mã ngành [Quản trị kinh doanh số](major_name)
+    - mã ngành của [Truyền thông đa phương tiện](major_name) là bao nhiêu?
+    - mã ngành [Công nghệ truyền thông](major_name)
+    - mã ngành của [Thương mại điện tử](major_name) là gì?
+    - ngành [Marketing số](major_name) có mã ngành
+    - mã ngành của [Marketing số](major_name)
+    - tôi cần biết mã ngành [Marketing số](major_name)
+    - [Quản lý logistics và chuỗi cung ứng](major_name) có mã ngành gì?
+    - bạn có thể cho tôi biết mã ngành [Quản trị văn phòng](major_name) không?
+    - mã ngành của ngành [Khoa học máy tính AI Big Data](major_name)?
+    - chương trình [Mạng máy tính và truyền thông dữ liệu](major_name) có mã ngành như nào?
+    - ngành [Kỹ thuật phần mềm liên kết quốc tế](major_name) có mã ngành gì?
+    - xin cho biết mã ngành của [Hệ thống thông tin](major_name)
+    - ngành [Kỹ thuật phần mềm](major_name) có mã ngành là gì?
+    - cần mã ngành của [Công nghệ thông tin](major_name)
+    - mã ngành [Công nghệ thông tin chất lượng cao](major_name) là gì?
+    - mã ngành [Công nghệ thông tin quốc tế](major_name)
+    - ngành [An toàn thông tin](major_name) có mã ngành 
+    - [An toàn thông tin](major_name) mã ngành là
+    - mã ngành của ngành [Công nghệ ô tô](major_name)?
+    - có thể cho tôi biết mã ngành của [Kỹ thuật điện, điện tử](major_name) không?
+    - mã ngành của ngành [Điện tử - viễn thông](major_name) là gì?
+    - xin mã ngành của ngành [Vi mạch bán dẫn](major_name)
+    - mã ngành của [Vi mạch bán dẫn](major_name)
+    - tìm mã ngành của ngành [Tự động hóa](major_name)
+    - mã ngành của [Cơ điện tử](major_name) là bao nhiêu?
+    - Ngành [Thiết kế đồ họa](major_name) có mã ngành bao nhiêu?
+    - Mã ngành của [Quản trị kinh doanh số](major_name) là gì?
+    - Em muốn biết mã ngành của ngành [Truyền thông đa phương tiện](major_name).
+    - Có thể biết về mã ngành của [Công nghệ truyền thông](major_name) không?
+    - Ngành [Thương mại điện tử](major_name) có mã ngành là gì vậy?
+    - Mã ngành của [Marketing số](major_name) là 
+    - Mã ngành chính thức của [Quản lý logistics và chuỗi cung ứng](major_name) là gì?
+    - Bạn có thể tìm giúp mình mã ngành của [Quản trị văn phòng](major_name) không?
+    - Ngành [Khoa học máy tính AI Big Data](major_name) mã ngành 
+    - ngành [Mạng máy tính và truyền thông dữ liệu](major_name) có mã ngành là
+    - Ngành học [Kỹ thuật phần mềm liên kết quốc tế](major_name) được cấp mã ngành như thế nào?
+    - Cho mình biết về mã ngành của ngành [Hệ thống thông tin](major_name) với.
+    - mã ngành của ngành [Kỹ thuật phần mềm](major_name)
+    - Bạn có biết mã ngành được quy định cho ngành [Công nghệ thông tin](major_name) không?
+    - Cho mình xin mã ngành của [Công nghệ thông tin chất lượng cao](major_name) nhé!
+    - Ngành học [Công nghệ thông tin quốc tế](major_name) có mã ngành là gì vậy?
+    - Mã ngành đào tạo của ngành [An toàn thông tin](major_name) là
+    - mã ngành của [An toàn thông tin](major_name) 
+    - Ngành [Kỹ thuật điện, điện tử](major_name) có mã ngành là?
+    - Em muốn tra cứu mã ngành của [Điện tử - viễn thông](major_name), bạn có thể giúp không?
+    - Bạn có thể cho biết mã ngành của ngành [Vi mạch bán dẫn](major_name) không?
+    - cho mã ngành của [Vi mạch bán dẫn](major_name)
+    - [Vi mạch bán dẫn](major_name) có mã ngành gì
+    - Nếu em đăng ký ngành [Tự động hóa](major_name), mã ngành sẽ là gì?
+    - Mã ngành dành cho [Cơ điện tử](major_name) theo quy định là gì?
+    - Mã ngành tuyển sinh của [Công nghệ thông tin](major_name)
+    - Mã ngành xét tuyển [An toàn thông tin](major_name)
+    - Mã ngành đăng ký học [Marketing số](major_name)
+
+- intent: ask_major_name
+  examples: |
+    - có những ngành gì
+    - trường có ngành gì
+    - ngành của trường
+    - trường những ngành gì
+    - Trường có ngành gì hay?
+    - Tôi muốn biết những ngành của trường
+    - Tôi muốn biết trường có những ngành gì?
+    - Trường bạn có những ngành gì?
+    - Danh sách các ngành đào tạo
+    - Trường đào tạo những ngành nào
+    - Các chuyên ngành đào tạo
+    - Ngành nghề đào tạo của trường
+    - Trường có đào tạo những ngành gì
+    - Liệt kê các ngành học của trường
+    - Nói về các ngành đào tạo
+    - Các chương trình đào tạo hiện có
+    - Những ngành trường đang đào tạo
+    - Các ngành đào tạo
+    - Chương trình đào tạo năm nay
+    - Trường có bao nhiêu ngành
+    - Các ngành học chính
+    - Những ngành đào tạo chính
+    - Các ngành của trường
+    - Các ngành học hiện tại
+    - ICTU đào tạo những ngành gì
+
+
+- intent: ask_industry_group
+  examples: |
+    - Trường có những nhóm ngành 
+    - Các nhóm ngành đào tạo
+    - Nhóm ngành của trường
+    - Danh sách nhóm ngành
+    - Trường đào tạo những nhóm ngành gì
+    - Các nhóm ngành chính
+    - Nhóm ngành chính của trường
+    - Giới thiệu các nhóm ngành
+    - Trường có mấy nhóm ngành
+    - Các nhóm ngành đào tạo
+    - Nhóm ngành đào tạo chính
+    - Nhóm ngành đào tạo của trường
+    - Các nhóm ngành của trường
+    - Trường có những nhóm ngành nào
+    - Nhóm ngành nào đang hot
+    - Các nhóm ngành hiện có
+    - Nhóm ngành mà trường có
+    - Nhóm ngành hiện có
+    - Các nhóm ngành
+    - Nhóm ngành chính
+    - cho t nhóm ngành 
+    - cho biết nhóm ngành của trường
+
+- intent: ask_major_industry_group
+  examples: |
+    - Nhóm ngành [Công nghệ thông tin](industry_group) gồm những ngành nào?
+    - Trong nhóm ngành [Kỹ thuật công nghệ số](industry_group) có những ngành gì?
+    - Nhóm ngành [Kinh tế - Quản trị số](industry_group) bao gồm các ngành nào?
+    - Bạn có thể liệt kê các ngành thuộc nhóm ngành [Mỹ thuật - Truyền thông báo chí](industry_group) không?
+    - Nhóm ngành [Liên kết quốc tế - Chất lượng cao](industry_group) đào tạo những ngành nào?
+    - Mình muốn biết nhóm ngành [Công nghệ thông tin](industry_group) có những ngành học nào?
+    - Liệt kê giúp tôi các ngành trong nhóm ngành [Kỹ thuật công nghệ số](industry_group).
+    - Các ngành thuộc nhóm ngành [Kinh tế - Quản trị số](industry_group) là gì?
+    - Trong nhóm ngành [Mỹ thuật - Truyền thông báo chí](industry_group) có bao nhiêu ngành?
+    - Trường có đào tạo những ngành nào thuộc nhóm ngành [Liên kết quốc tế - Chất lượng cao](industry_group)?
+    - Nhóm ngành [Công nghệ thông tin](industry_group) có bao nhiêu ngành?
+    - Bạn có thể cho biết danh sách ngành trong nhóm ngành [Kỹ thuật công nghệ số](industry_group) không?
+    - Tôi đang tìm hiểu về nhóm ngành [Kinh tế - Quản trị số](industry_group), có những ngành nào?
+    - Nhóm ngành [Mỹ thuật - Truyền thông báo chí](industry_group) gồm các ngành nào?
+    - Danh sách các ngành thuộc nhóm ngành [Liên kết quốc tế - Chất lượng cao](industry_group) là gì?
+    - Nhóm ngành [Công nghệ thông tin](industry_group) thì có ngành gì
+    - Bạn có danh sách ngành thuộc nhóm ngành [Kỹ thuật công nghệ số](industry_group) không?
+    - Hãy cho tôi biết các ngành thuộc nhóm ngành [Kinh tế - Quản trị số](industry_group).
+    - Trong nhóm ngành [Mỹ thuật - Truyền thông báo chí](industry_group) có những ngành đào tạo nào?
+    - Tôi quan tâm đến nhóm ngành [Liên kết quốc tế - Chất lượng cao](industry_group) 
+    - Nhóm ngành trong [Công nghệ thông tin](industry_group) có những ngành nào?
+    - Nhóm ngành ở [Kỹ thuật công nghệ số](industry_group) có những ngành nào?
+    - Nhóm ngành về [Kinh tế - Quản trị số](industry_group) có những ngành nào?
+    - Nhóm ngành của [Mỹ thuật - Truyền thông báo chí](industry_group) có những ngành nào?
+    - Nhóm ngành của [Liên kết quốc tế - Chất lượng cao](industry_group) có những ngành nào?
+    
+- intent: ask_major_type_edu
+  examples: |
+    - Ngành [Thiết kế đồ họa](major_name) đào tạo gì
+    - Hệ đào tạo của ngành [Quản trị kinh doanh số](major_name) gồm những gì?
+    - Ngành [Truyền thông đa phương tiện](major_name) đào tạo hệ gì?
+    - Các hệ đào tạo của ngành [Công nghệ truyền thông](major_name) là gì?
+    - Hệ đào tạo của ngành [Thương mại điện tử](major_name) có những hệ nào?
+    - Ngành [Marketing số](major_name) đào tạo những hệ nào
+    - đào tạo ngành [An toàn thông tin](major_name) ra sao
+    - ngành [Marketing số](major_name) có hệ đào tạo nào
+    - đào tạo của ngành [Quản lý logistics và chuỗi cung ứng](major_name) có gì
+    - Hệ đào tạo của ngành [Quản trị văn phòng](major_name) là gì?
+    - Ngành [Khoa học máy tính AI Big Data](major_name) có hệ đào tạo nào?
+    - Các hệ đào tạo của ngành [Mạng máy tính và truyền thông dữ liệu](major_name) gồm những gì?
+    - Ngành [Kỹ thuật phần mềm liên kết quốc tế](major_name) có các hệ đào tạo nào?
+    - Hệ đào tạo của ngành [Hệ thống thông tin](major_name) có bao nhiêu loại?
+    - Ngành [Kỹ thuật phần mềm](major_name) đào tạo hệ gì?
+    - Ngành [Công nghệ thông tin](major_name) có những hệ đào tạo nào?
+    - hệ đào tạo của ngành [Công nghệ thông tin chất lượng cao](major_name) gồm những hệ nào
+    - Ngành [Công nghệ thông tin quốc tế](major_name) có hệ đào tạo nào?
+    - Hệ đào tạo của ngành [An toàn thông tin](major_name) là gì?
+    - [An toàn thông tin](major_name) dào tạo như nào
+    - hệ đào tạo của [An toàn thông tin](major_name) 
+    - Ngành [Công nghệ ô tô](major_name) đào tạo theo những hệ nào?
+    - Ngành [Kỹ thuật điện, điện tử](major_name) có hệ đào tạo nào?
+    - Hệ đào tạo của ngành [Điện tử - viễn thông](major_name) gồm những gì?
+    - Ngành [Vi mạch bán dẫn](major_name) đào tạo theo hệ nào?
+    - [Vi mạch bán dẫn](major_name) có hệ đào tạo nào
+    - hệ đào tạo của [Vi mạch bán dẫn](major_name)
+    - hệ đào tạo của ngành [Vi mạch bán dẫn](major_name)
+    - Các hệ đào tạo của ngành [Tự động hóa](major_name) là gì?
+    - Ngành [Cơ điện tử](major_name) có những hệ đào tạo nào?
+    - Hệ đào tạo của ngành [Kỹ thuật máy tính](major_name) gồm những gì?
+    - Ngành [Kỹ thuật máy tính](major_name) có hệ đào tạo nào?
+    - Ngành [Marketing số](major_name) đào tạo theo hệ chính quy hay không
+    - Ngành [Khoa học máy tính AI Big Data](major_name) đào tạo theo hệ nào
+    - Hệ đào tạo chính quy của ngành [Công nghệ thông tin](major_name)
+    - Ngành [An toàn thông tin](major_name) có đào tạo hệ từ xa không
+
+- intent: ask_major_point_transcript
+  examples: |
+    - Ngành [Thiết kế đồ họa](major_name) xét tuyển theo học bạ cần bao nhiêu điểm?
+    - Điểm học bạ để đăng ký ngành [Tự động hóa](major_name) là bao nhiêu?
+    - Nếu xét tuyển học bạ, ngành [Công nghệ thông tin](major_name) yêu cầu bao nhiêu điểm?
+    - Ngành [Khoa học máy tính AI Big Data](major_name) có điểm chuẩn xét tuyển học bạ thế nào?
+    - Em muốn hỏi điểm xét tuyển theo học bạ của ngành [Thiết kế đồ họa](major_name).
+    - Điểm sàn xét tuyển theo học bạ của ngành [Quản trị kinh doanh số](major_name) là bao nhiêu?
+    - xét học bạ thì ngành [Truyền thông đa phương tiện](major_name) cần bao nhiêu điểm 
+    - Xét tuyển học bạ vào ngành [Công nghệ truyền thông](major_name) cần bao nhiêu điểm
+    - Ngành [Thương mại điện tử](major_name) xét tuyển học bạ như thế nào?
+    - Ngành [Marketing số](major_name) lấy điểm học bạ ra sao
+    - Điểm học bạ ngành [Marketing số](major_name)
+    - Ngành [Quản lý logistics và chuỗi cung ứng](major_name) lấy điểm học bạ bao nhiêu?
+    - Cho mình xin điểm chuẩn xét tuyển theo học bạ của ngành [Quản trị văn phòng](major_name).
+    - Nếu xét học bạ, ngành [Mạng máy tính và truyền thông dữ liệu](major_name) cần bao nhiêu điểm?
+    - Ngành [Kỹ thuật phần mềm liên kết quốc tế](major_name) xét tuyển theo học bạ như thế nào?
+    - Điểm xét tuyển theo học bạ của ngành [Hệ thống thông tin](major_name) năm nay là bao nhiêu?
+    - Nếu đăng ký ngành [Kỹ thuật phần mềm](major_name) bằng học bạ, cần đạt mức điểm nào?
+    - Điểm học bạ ngành [Công nghệ thông tin](major_name) là bao nhiêu?
+    - Em muốn biết ngành [Công nghệ thông tin chất lượng cao](major_name) xét tuyển theo học bạ thế nào?
+    - Nếu xét tuyển theo học bạ, ngành [Công nghệ thông tin quốc tế](major_name) cần bao nhiêu điểm?
+    - Ngành [An toàn thông tin](major_name) có xét tuyển học bạ lấy điểm như nào
+    - [An toàn thông tin](major_name) thì lấy điểm học bạ bao nhiêu
+    - Cho mình xin điểm xét tuyển theo học bạ của ngành [Công nghệ ô tô](major_name).
+    - Điểm học bạ xét tuyển ngành [Kỹ thuật điện, điện tử](major_name) là bao nhiêu?
+    - Nếu xét tuyển ngành [Điện tử - viễn thông](major_name) theo học bạ, điểm chuẩn là bao nhiêu?
+    - ngành [Vi mạch bán dẫn](major_name) xét tuyển học bạ bao điểm
+    - Em muốn biết ngành [Tự động hóa](major_name) xét tuyển học bạ như thế nào?
+    - Nếu xét tuyển học bạ, ngành [Cơ điện tử](major_name) có yêu cầu gì về điểm?
+    - Nếu đăng ký ngành [Kỹ thuật máy tính](major_name) bằng học bạ, cần bao nhiêu điểm?
+    - Điểm chuẩn xét tuyển theo học bạ ngành [Kỹ thuật máy tính](major_name) là bao nhiêu?
+    - Nếu xét tuyển theo học bạ, ngành [Công nghệ thông tin](major_name) yêu cầu bao nhiêu điểm?
+    - Điểm học bạ để vào ngành [Hệ thống thông tin](major_name) năm nay là bao nhiêu?
+    - Nếu xét tuyển ngành [Mạng máy tính và truyền thông dữ liệu](major_name) bằng học bạ, cần bao nhiêu điểm?
+    - Ngành [Vi mạch bán dẫn](major_name) xét tuyển học bạ cần đạt bao nhiêu điểm?
+    - Em muốn biết ngành [Khoa học máy tính AI Big Data](major_name) lấy điểm học bạ bao nhiêu
+    - Điểm học bạ ngành [Marketing số](major_name) 
+    - Điểm học bạ của [Vi mạch bán dẫn](major_name)
+    - [Vi mạch bán dẫn](major_name) điểm học bạ
+    - Điểm học bạ của [Marketing số](major_name) 
+    - Ngành [Thương mại điện tử](major_name) lấy điểm học bạ như thế nào?
+    - Điểm chuẩn xét tuyển theo học bạ ngành [Điện tử - viễn thông](major_name) năm nay là bao nhiêu?
+
+- intent: ask_major_point
+  examples: |
+    - thi THPT cần bao nhiêu cho [Thiết kế đồ họa](major_name)?
+    - Điểm chuẩn xét tuyển theo điểm thi THPT của ngành [Tự động hóa](major_name) là bao nhiêu?
+    - Nếu em đăng ký xét tuyển ngành [Công nghệ thông tin](major_name) bằng điểm thi THPT, cần đạt bao nhiêu điểm?
+    - Ngành [Khoa học máy tính AI Big Data](major_name) lấy bao nhiêu điểm theo điểm thi THPT?
+    - Cho mình xin điểm chuẩn xét tuyển THPT của ngành [Thiết kế đồ họa](major_name) với ạ.
+    - Em muốn biết điểm thi THPT bao nhiêu thì có thể vào ngành [Quản trị kinh doanh số](major_name)?
+    - Điểm chuẩn xét tuyển THPT của ngành [Truyền thông đa phương tiện](major_name) là bao nhiêu?
+    - Nếu xét tuyển theo điểm thi THPT, ngành [Công nghệ truyền thông](major_name) lấy bao nhiêu điểm?
+    - Trường có ngành [Thương mại điện tử](major_name), điểm thi THPT cần đạt bao nhiêu?
+    - Ngành [Marketing số](major_name) xét tuyển theo điểm thi THPT thế nào?
+    - Tư vấn giúp em điểm chuẩn theo điểm thi THPT của ngành [Quản lý logistics và chuỗi cung ứng](major_name).
+    - cho em xin điểm chuẩn xét tuyển THPT ngành [Quản trị văn phòng](major_name) với ạ.
+    - Nếu xét tuyển theo điểm thi THPT, ngành [Mạng máy tính và truyền thông dữ liệu](major_name) cần bao nhiêu điểm?
+    - Ngành [Kỹ thuật phần mềm liên kết quốc tế](major_name) xét tuyển theo điểm thi THPT như thế nào?
+    - điểm ngành [Hệ thống thông tin](major_name) xét tuyển theo điểm thi THPT.
+    - Em muốn biết ngành [Kỹ thuật phần mềm](major_name) lấy bao nhiêu điểm xét tuyển từ điểm thi THPT?
+    - Điểm sàn theo điểm thi THPT của ngành [Công nghệ thông tin](major_name) là bao nhiêu?
+    - Ngành [Công nghệ thông tin chất lượng cao](major_name) xét tuyển theo điểm thi THPT cần bao nhiêu điểm?
+    - Nếu xét tuyển ngành [Công nghệ thông tin quốc tế](major_name) theo điểm thi THPT, điểm chuẩn bao nhiêu?
+    - Ngành [An toàn thông tin](major_name) lấy điểm thi THPT 
+    - điểm thi thpt của [An toàn thông tin](major_name) 
+    - diểm thi của [An toàn thông tin](major_name) 
+    - Em muốn biết điểm chuẩn THPT ngành [Công nghệ ô tô](major_name).
+    - giúp em điểm chuẩn theo điểm thi THPT của ngành [Kỹ thuật điện, điện tử](major_name) không?
+    - Nếu xét tuyển ngành [Điện tử - viễn thông](major_name) bằng điểm thi THPT, điểm chuẩn bao nhiêu?
+    - Trường có ngành [Vi mạch bán dẫn](major_name), điểm chuẩn xét tuyển theo điểm thi THPT như thế nào?
+    - Cho mình xin điểm xét tuyển THPT của ngành [Tự động hóa](major_name).
+    - Em muốn hỏi điểm chuẩn xét tuyển THPT của ngành [Cơ điện tử](major_name) là bao nhiêu?
+    - Nếu đăng ký ngành [Kỹ thuật máy tính](major_name) bằng điểm thi THPT, cần đạt mức điểm nào?
+    - Điểm chuẩn ngành [Kỹ thuật máy tính](major_name) theo điểm thi THPT là bao nhiêu?
+    - Nếu xét tuyển theo điểm thi THPT, ngành [Công nghệ thông tin](major_name) điểm bao nhiêu đỗ được
+    - Điểm chuẩn THPT của ngành [Hệ thống thông tin](major_name) năm nay thế nào?
+    - Cho em xin điểm sàn xét tuyển theo điểm thi THPT của ngành [Quản trị kinh doanh số](major_name).
+    - Nếu xét tuyển ngành [Mạng máy tính và truyền thông dữ liệu](major_name) bằng điểm thi THPT, cần bao nhiêu điểm?
+    - Ngành [Vi mạch bán dẫn](major_name) lấy điểm thi THPT bao nhiêu
+    - [Vi mạch bán dẫn](major_name) thi THPT lấy điểm như nào
+    - Em muốn biết ngành [Khoa học máy tính AI Big Data](major_name) xét tuyển theo điểm thi THPT thế nào?
+    - Điểm thi THPT để đỗ ngành [Marketing số](major_name)?
+    - Bao điểm thi để trúng ngành [Marketing số](major_name)
+    - Điểm thi đỗ được [Marketing số](major_name)?
+    - Ngành [Thương mại điện tử](major_name) lấy điểm thi THPT bao nhiêu?
+    - Điểm thi THPT ngành [Điện tử - viễn thông](major_name) năm nay là bao nhiêu?
+
+  
+- intent: ask_major_career
+  examples: |
+    - cơ hội việc làm của ngành [An toàn thông tin](major_name)
+    - cơ hội làm việc ngành [An toàn thông tin](major_name)
+    - ngành [An toàn thông tin](major_name) ra trường làm gì
+    - sinh viên [An toàn thông tin](major_name) có thể làm việc ở đâu
+    - tốt nghiệp ngành [An toàn thông tin](major_name) làm công việc gì
+    - ngành [Vi mạch bán dẫn](major_name) có cơ hội việc làm như thế nào
+    - cơ hội nghề nghiệp của ngành [Vi mạch bán dẫn](major_name)
+    - sinh viên tốt nghiệp [Vi mạch bán dẫn](major_name) làm ở đâu
+    - ra trường ngành [Vi mạch bán dẫn](major_name) làm gì
+    - ngành [Marketing số](major_name) có triển vọng việc làm không
+    - cơ hội việc làm của ngành [Marketing số](major_name) như thế nào
+    - sinh viên [Marketing số](major_name) ra trường làm gì
+    - tốt nghiệp [Marketing số](major_name) có dễ xin việc không
+    - Cơ hội việc làm của ngành [Khoa học máy tính AI Big Data](major_name)
+    - ngành [Khoa học máy tính AI Big Data](major_name) ra trường làm gì
+    - sinh viên [Khoa học máy tính AI Big Data](major_name) có thể làm việc ở đâu
+    - tốt nghiệp ngành [Khoa học máy tính AI Big Data](major_name) làm công việc gì
+    - cơ hội việc làm ngành [Thương mại điện tử](major_name)
+    - ngành [Thương mại điện tử](major_name) ra trường làm gì
+    - sinh viên [Thương mại điện tử](major_name) có thể làm việc ở đâu
+    - tốt nghiệp ngành [Thương mại điện tử](major_name) làm công việc gì
+
+- intent: ask_major_link_major
+  examples: |
+    - website của ngành [Vi mạch bán dẫn](major_name)
+    - link web ngành [Vi mạch bán dẫn](major_name)
+    - trang web của ngành [Vi mạch bán dẫn](major_name)
+    - website ngành [Marketing số](major_name)
+    - link web ngành [Marketing số](major_name)
+    - trang web của ngành [Marketing số](major_name)
+    - website ngành [Khoa học máy tính AI Big Data](major_name)
+    - link web ngành [Khoa học máy tính AI Big Data](major_name)
+    - trang web của ngành [Khoa học máy tính AI Big Data](major_name)
+    - Ngành [Công nghệ thông tin](major_name) liên quan đến ngành nào
+    - Ngành [Kỹ thuật phần mềm](major_name) có liên kết với ngành nào
+    - Ngành học liên quan đến [An toàn thông tin](major_name)
+    - Các ngành liên quan đến [Marketing số](major_name)
+    - Ngành học gần với [Thương mại điện tử](major_name)
+    - Ngành [Vi mạch bán dẫn](major_name) có liên quan đến ngành nào khác
+    - Các ngành tương tự [Khoa học máy tính AI Big Data](major_name)
+    - Ngành học có liên quan đến [Truyền thông đa phương tiện](major_name)
+    - Ngành [Thiết kế đồ họa](major_name) liên kết với ngành nào
+    - Các ngành học gần với [Quản trị kinh doanh số](major_name)
+    - Ngành [Công nghệ ô tô](major_name) liên quan đến ngành nào
+    - Ngành học tương tự [Kỹ thuật điện, điện tử](major_name)
+    - Các ngành liên quan đến [Điện tử - viễn thông](major_name)
+    - Ngành [Cơ điện tử](major_name) có liên kết với ngành nào
+    - Các ngành tương đồng với [Tự động hóa](major_name)
+    - Ngành học liên quan đến [Mạng máy tính và truyền thông dữ liệu](major_name)
+    - Các ngành gần với [Hệ thống thông tin](major_name)
+    - Ngành [Kỹ thuật phần mềm liên kết quốc tế](major_name) liên quan đến ngành nào
+    - Các ngành tương tự [Quản lý logistics và chuỗi cung ứng](major_name)
+    - Ngành học gần với [Quản trị văn phòng](major_name)
+    - Các ngành liên quan đến [Công nghệ truyền thông](major_name)
+    - Cho tôi địa chỉ website của ngành [Công nghệ thông tin](major_name)
+    - Tôi muốn xem trang web của ngành [Kỹ thuật phần mềm](major_name)
+    - Có website nào giới thiệu về ngành [An toàn thông tin](major_name) không
+
+- intent: ask_school_name
+  examples: |
+    - cho mình biết tên trường bạn tư vấn
+    - tên trường là gì
+    - trường bạn tên là gì
+    - trường của bạn tên gì
+    - tên đầy đủ của trường là gì
+    - trường có tên là gì
+    - cho mình hỏi tên trường
+    - tên chính thức của trường
+    - trường mình tên gì vậy
+    - tên trường đại học của bạn là gì
+    - trường bạn đang tư vấn tên gì
+    - tên trường đại học
+    - trường này tên gì
+    - tên đầy đủ của trường đại học
+    - trường đại học này tên gì
+    - tên trường mà bạn đang tư vấn
+    - trường đại học mà bạn đang tư vấn tên gì
+    - tên chính thức của trường đại học
+    - trường có tên chính thức là gì
+    - tên gọi của trường là gì
+
+- intent: ask_admission_method
+  examples: |
+    - cho hỏi trường có mấy phương thức xét tuyển
+    - có mấy phương thức xet tuyen
+    - phuong thuc xet tuyen co may loai
+    - co may loai phuong thuc xet tuyen cua truong
+    - truong b thi co may phuong thuc xet truyen
+    - phuong thuc xet tuyen co gi
+    - minh muon biet phuong thuc xet tuyen cua truong
+    - k biet truong co may phunog thuc xet truyen
+    - phương thức xét tuyển có mấy loại
+    - mấy phương thức xét tuyển
+    - phương thức xét tuyển có gì
+    - nói về phương thức xét tuyển
+    - trường có hình thức xét tuyển nào
+    - truong co hinh thuc xet tuyen ra sao
+    - truong co hinh thuc xet truyen nhu nao
+
+- intent: ask_school_code
+  examples: |
+    - cho minh biết mã trường
+    - mã trường là gì
+    - cho mỉnh hỏi mã trường
+    - mã trường
+    - tôi cần mã trường
+    - tôi muốn mã trường
+    - cho hỏi mã trường như nào
+    - vậy mã trường thì sao?
+    - cho mình biết mã trường
+    - trường có mã trường là gì
+    - mã trường của trường?
+    - bạn có biết mã trường
+    - tôi muốn biết mã trường
+
+- intent: ask_contact_info
+  examples: |
+    - thong tin liên hệ
+    - cho mình xin thông tin liên hệ
+    - tôi muốn biết thông tin liên hệ
+    - một số thông tin liên hệ cho trường
+    - trường có thông tin liên hệ gì
+    - cho xin liên hệ với trường
+    - liên hệ với trường ra sao
+    - một vài thông tin liên hệ
+    - có thông tin liên hệ nào không?
+    - vậy còn thông tin liên hệ có không?
+    - thông tin liên hệ của trường
+    - xin thông tin liên hệ với trường
+
+
+- intent: ask_dkxt
+  examples: |
+    - đăng ký xét tuyển ở đâu
+    - làm sao đăng ký xét tuyển
+    - đăng ký xét tuyển kiểu gì
+    - có cách nào đăng ký xét tuyển
+    - tôi muốn đăng ký xét tuyển
+    - muốn đăng ký xét tuyển
+    - cho tôi đăng ký xét tuyển
+    - bạn cho mình đăng ký xét tuyển
+    - giúp tôi đăng ký xét tuyển
+    - đăng ký xét tuyển như nào
+    - cho mình đăng ký xét tuyển
+    - đăng ký xét tuyển ở đâu
+
+- intent: ask_faq_1 
+  examples: |
+    - nhập học thì có biểu mẫu?
+    - cho mình xin biểu mẫu nhập học
+    - biểu mẫu nhập học
+    - biểu mẫu nhập học bạn có không?
+    - mình muốn biểu mẫu về nhập học 
+    - muốn biết biểu mẫu nhập học
+    - bạn có biểu mẫu nhập học không?
+    - trường có bản biểu mẫu nhập học sẵn
+    - trường có mẫu nhập học không?
+    - xin biễu mẫu nhập học
+    - cho t biết biễu mẫu nhập học
+    - có bản biễu mẫu nhập học không?
+
+- intent: ask_faq_2
+  examples: | 
+    - biểu mẫu đăng ký xét tuyển có không?
+    - cho t biểu mẫu đăng ký xét tuyển
+    - biểu mẫu cho đăng ký xét tuyển
+    - mình muốn biết biểu mẫu đăng ký xét tuyển
+    - có biểu mẫu cho dkxt đại học không?
+    - t muon biểu mẫu đăng ký xét tuyễn
+    - bieu mau dkxt dai hoc
+    - biểu mẫu dkxt đại học
+    - dkxt đại học có biểu mẫu không?
+    - biểu mẫu cho dkxt
+    - biểu mẫu cho đăng ký xét tuyển
+    - cho tôi biểu mẫu của đăng ký xét tuyển
+
+- intent: ask_faq_3
+  examples: |
+    - tôi muốn người tư vấn
+    - tôi muốn được tư vấn trực tiếp
+    - làm sao để được tư vấn trực tiếp
+    - tôi cần tư vấn chi tiết hơn
+    - tôi muốn gặp tư vấn viên
+    - có thể tư vấn trực tiếp cho tôi không
+    - tôi muốn được tư vấn kỹ hơn
+    - làm thế nào để được tư vấn cụ thể hơn
+    - tôi cần gặp người tư vấn
+    - tôi muốn được tư vấn bởi con người
+    - có cách nào để được tư vấn trực tiếp không
+    - tôi muốn nói chuyện với tư vấn viên
+    - làm sao để được tư vấn chi tiết
+    - tôi cần được tư vấn cụ thể hơn
+    - có thể cho tôi thông tin để liên hệ tư vấn trực tiếp không
+    - tôi muốn được tư vấn bởi người thật
+    - làm thế nào để được tư vấn trực tiếp
+    - tôi cần được tư vấn kỹ lưỡng hơn
+    - có thể cho tôi thông tin liên hệ để được tư vấn không
+    - tôi muốn được tư vấn chi tiết hơn về ngành học
+    - làm sao để được tư vấn trực tiếp về ngành học
+
+- intent: ask_faq_4
+  examples: |
+    - quy chế tuyển sinh 
+    - cho biết quy chế tuyển sinh là 
+    - thông tin quy chế tuyển sinh 
+    - trường có thông tin về quy chế tuyển sinh không
+    - mình muốn biết quy chế tuyển sinh của trường
+    - trường có quy chế tuyền sinh k?
+    - cho hỏi quy chế tuyển sinh 
+    
+- intent: ask_major_info
+  examples: |
+    - Mình muốn tìm hiểu về ngành [Thương mại điện tử](major_name)
+    - Cho mình biết về ngành [Thương mại điện tử](major_name)
+    - Tôi muốn biết thêm về ngành [Công nghệ thông tin](major_name)
+    - Thông tin chi tiết về ngành [An toàn thông tin](major_name)
+    - Giới thiệu về ngành [Marketing số](major_name)
+    - Ngành [Vi mạch bán dẫn](major_name) học những gì
+    - Ngành [Khoa học máy tính AI Big Data](major_name) có gì
+    - Tôi muốn biết tổng quan về ngành [Kỹ thuật phần mềm](major_name)
+    - Cho tôi thông tin về ngành [Truyền thông đa phương tiện](major_name)
+    - Ngành [Thiết kế đồ họa](major_name) học những gì
+    - Tìm hiểu về ngành [Quản trị kinh doanh số](major_name)
+    - Thông tin tổng quan về ngành [Công nghệ ô tô](major_name)
+    - Giới thiệu ngành [Kỹ thuật điện, điện tử](major_name)
+    - Tôi muốn biết về chương trình đào tạo ngành [Điện tử - viễn thông](major_name)
+    - Ngành [Cơ điện tử](major_name) học những môn gì
+    - Tôi quan tâm đến ngành [Tự động hóa](major_name)
+    - Cho tôi biết về ngành [Mạng máy tính và truyền thông dữ liệu](major_name)
+    - Tìm hiểu thông tin ngành [Hệ thống thông tin](major_name)
+    - Ngành [Kỹ thuật phần mềm liên kết quốc tế](major_name) như thế nào
+    - Tôi muốn biết thêm về ngành [Quản lý logistics và chuỗi cung ứng](major_name)
+    - Thông tin về ngành [Quản trị văn phòng](major_name)
+    - Giới thiệu sơ lược về ngành [Công nghệ truyền thông](major_name)
+    - Học ngành [Thương mại điện tử](major_name) sẽ được học những gì
+    - Nội dung đào tạo của ngành [Công nghệ thông tin](major_name) là gì
+    - Chương trình học của ngành [An toàn thông tin](major_name) gồm những môn nào
+    - Ngành [Marketing số](major_name) có những môn học gì
+    - Kiến thức được học trong ngành [Vi mạch bán dẫn](major_name)
+    - Môn học chính của ngành [Khoa học máy tính AI Big Data](major_name)
+    - Ngành [Kỹ thuật phần mềm](major_name) dạy những kiến thức gì
+    - Nội dung chương trình học ngành [Truyền thông đa phương tiện](major_name)
+
+- intent: ask_major_name_list_by_subject_group
+  examples: |
+    - cho mình danh sách các ngành theo khối [A0](user_subject_group) được không?
+    - ngành học nào có thể đăng ký theo khối [a00](user_subject_group)?
+    - mình muốn biết khối [a00](user_subject_group) có thể xét tuyển vào những ngành nào?
+    - các ngành xét tuyển theo khối [a0](user_subject_group) là gì?
+    - danh sách ngành nào có khối [A0](user_subject_group)?
+    - trường có ngành xét tuyển khối [a0](user_subject_group)?
+    - mình có thể chọn ngành nào nếu xét tuyển theo khối [A00](user_subject_group)?
+    - những ngành nào khối [A00](user_subject_group)?
+    - học khối [A00](user_subject_group) có thể đăng ký ngành nào?
+    - xin danh sách các ngành dành cho khối [A0](user_subject_group).
+    - những ngành đào tạo nào xét tuyển theo khối [A00](user_subject_group)?
+    - ở khối [A00](user_subject_group) có ngành học nào hot?
+    - ngành nào dành cho học sinh khối [a00](user_subject_group)?
+    - giúp mình các ngành học theo khối [A00](user_subject_group).
+    - có thể cho mình biết những ngành nào thuộc khối [A00](user_subject_group) không?
+    - những ngành nàovới tổ hợp môn khối [A00](user_subject_group)?
+    - ngành nào xét tuyển bằng khối [A00](user_subject_group)?
+    - các ngành có thể xét tuyển bằng tổ hợp môn của khối [A00](user_subject_group)?
+    - danh sách các ngành học theo từng khối thi, cụ thể là khối [A00](user_subject_group).
+    - ngành nào sử dụng tổ hợp môn khối [A00](user_subject_group) để xét tuyển?
+    - cho mình danh sách ngành khối [c01](user_subject_group).
+    - những ngành nào với khối [c01](user_subject_group)?
+    - ngành học nào xét tuyển khối [C01](user_subject_group)?
+    - trường có xét tuyển ngành theo khối [C01](user_subject_group)?
+    - các ngành xét tuyển khối [C14](user_subject_group) là gì?
+    - xin danh sách ngành xét tuyển theo tổ hợp khối [C14](user_subject_group).
+    - ngành nào có khối [c14](user_subject_group)?
+    - mình có thể xét tuyển ngành nào với khối [C14](user_subject_group)?
+    - các ngành phù hợp với học sinh khối [c14](user_subject_group)?
+    - danh sách ngành theo khối [c14](user_subject_group) có không?
+    - có thể học ngành nào nếu chọn khối [C14](user_subject_group)?
+    - ngành học nào theo tổ hợp môn khối [C14](user_subject_group)?
+    - trường có đào tạo ngành xét tuyển bằng khối [C14](user_subject_group)?
+    - các ngành nào thuộc tổ hợp môn của khối [C14](user_subject_group)?
+    - xin danh sách các ngành xét tuyển theo khối [C14](user_subject_group).
+    - ngành nào có thể học nếu xét tuyển theo khối [C14](user_subject_group)?
+    - những ngành học nào phù hợp với tổ hợp môn của khối [C14](user_subject_group)?
+    - các ngành xét tuyển khối [D01](user_subject_group) là gì?
+    - xin danh sách ngành xét tuyển theo tổ hợp khối [d01](user_subject_group).
+    - ngành nào có khối [D01](user_subject_group)?
+    - mình có thể xét tuyển ngành nào với khối [d01](user_subject_group)?
+    - các ngành phù hợp với học sinh khối [d01](user_subject_group)?
+    - danh sách ngành theo khối [d01](user_subject_group) có không?
+    - có thể học ngành nào nếu chọn khối [d01](user_subject_group)?
+    - ngành học theo tổ hợp môn khối [d01](user_subject_group)?
+    - trường có xét tuyển khối [D01](user_subject_group)?
+    - các ngành nào thuộc tổ hợp môn của khối [D1](user_subject_group)?
+    - xin danh sách các ngành xét tuyển theo khối [D1](user_subject_group).
+    - ngành nào có thể học nếu xét tuyển theo khối [d1](user_subject_group)?
+    - những ngành học nào phù hợp với tổ hợp môn của khối [d1](user_subject_group)?
+
+- intent: ask_major_name_list_by_point
+  examples: |
+    - có ngành nào lấy [1.0](user_point) điểm không?
+    - những ngành nào có điểm chuẩn dưới [1.5](user_point)?
+    - mình muốn biết danh sách ngành có điểm trên [2.0](user_point)
+    - các ngành nào có điểm xét tuyển từ [2.5](user_point) trở xuống?
+    - trường có ngành nào xét tuyển trên [3.0](user_point) điểm không?
+    - cho mình danh sách ngành có điểm từ [3.5](user_point) trở xuống
+    - cho biết ngành nào lấy điểm trên [4.0](user_point)
+    - ngành nào có điểm chuẩn dưới [4.5](user_point) điểm?
+    - liệt kê các ngành có điểm chuẩn thấp hơn [5.0](user_point)
+    - mình cần danh sách ngành học có điểm dưới [5.5](user_point)
+    - điểm sàn của những ngành nào dưới [6.0](user_point)?
+    - ngành nào có mức điểm xét tuyển thấp hơn [6.5](user_point)?
+    - có ngành nào nhận sinh viên với mức điểm dưới [7.0](user_point) không?
+    - ngành có điểm từ [7.5](user_point) trở lên
+    - trường đào tạo ngành nào có điểm xét tuyển dưới [8.0](user_point)?
+    - xin danh sách các ngành có mức điểm từ [8.5](user_point) trở xuống
+    - các ngành nào xét tuyển dưới [9.0](user_point) điểm vậy?
+    - cho em hỏi trường có ngành nào nhận hồ sơ dưới [9.5](user_point) điểm không?
+    - liệt kê giúp em danh sách ngành có điểm dưới [10.0](user_point)
+    - em muốn tìm ngành có điểm sàn thấp hơn [11.0](user_point), có không ạ?
+    - các ngành xét tuyển từ [12.0](user_point) trở xuống gồm những ngành nào?
+    - điểm chuẩn ngành nào trên [13.0](user_point) vậy?
+    - mình đang quan tâm đến những ngành có điểm xét tuyển dưới [14.0](user_point)
+    - trường có ngành nào xét tuyển trên [15.0](user_point) không?
+    - xin danh sách các ngành có mức điểm xét tuyển nhỏ hơn [16.0](user_point)
+    - có ngành nào lấy điểm trên [17.0](user_point) không?
+    - những ngành nào nhận hồ sơ với điểm dưới [18.0](user_point)?
+    - ngành nào có mức điểm chuẩn từ [19.0](user_point) trở xuống?
+    - em muốn tìm ngành có điểm đầu vào nhỏ hơn [20.0](user_point), có không ạ?
+    - xin danh sách những ngành lấy điểm chuẩn từ [21.0](user_point) trở xuống
+    - các ngành xét tuyển trên [22.0](user_point) điểm là gì?
+    - liệt kê các ngành có điểm xét tuyển lớn hơn [23.0](user_point) điểm
+    - điểm chuẩn thấp hơn [24.0](user_point) 
+    - trường có ngành nào có điểm chuẩn không quá [25.0](user_point)?
+    - xin danh sách những ngành có điểm xét tuyển dưới [26.0](user_point)
+    - có ngành nào lấy điểm chuẩn dưới [27.0](user_point) không?
+    - những ngành nào thuộc danh sách có điểm xét tuyển thấp hơn [28.0](user_point)?
+    - em muốn tìm những ngành có điểm xét tuyển trên [29.0](user_point), có thể giúp em không?
+    - có ngành nào xét tuyển với điểm dưới [30.0](user_point) không?
+    - nếu điểm của em khoảng [15.0](user_point) thì có thể vào ngành nào?
+    - điểm chuẩn tối thiểu của các ngành là bao nhiêu? Có ngành nào dưới [18.0](user_point) không?
+    - em có điểm khoảng [22.0](user_point) có ngành nào đủ điểm
+    - nếu em được [20.5](user_point) điểm thì có thể xét tuyển ngành nào?
+    - ngành nào có điểm chuẩn thi thpt dưới [1.0](user_point) điểm?
+    - ngành nào có điểm chuẩn thi thpt dưới [2.0](user_point) điểm?
+    - ngành nào có điểm chuẩn thi thpt trên [2.5](user_point) điểm?
+    - ngành nào có điểm chuẩn thi thpt dưới [3.0](user_point) điểm?
+    - Ngành nào có điểm chuẩn trên [3.5](user_point) điểm?
+
+- intent: ask_major_career
+  examples: |
+    - cơ hội việc làm của ngành [An toàn thông tin](major_name)
+    - cơ hội làm việc ngành [An toàn thông tin](major_name)
+    - ngành [An toàn thông tin](major_name) ra trường làm gì
+    - sinh viên [An toàn thông tin](major_name) có thể làm việc ở đâu
+    - tốt nghiệp ngành [An toàn thông tin](major_name) làm công việc gì
+    - ngành [Vi mạch bán dẫn](major_name) có cơ hội việc làm như thế nào
+    - cơ hội nghề nghiệp của ngành [Vi mạch bán dẫn](major_name)
+    - sinh viên tốt nghiệp [Vi mạch bán dẫn](major_name) làm ở đâu
+    - ra trường ngành [Vi mạch bán dẫn](major_name) làm gì
+    - ngành [Marketing số](major_name) có triển vọng việc làm không
+    - cơ hội việc làm của ngành [Marketing số](major_name) như thế nào
+    - sinh viên [Marketing số](major_name) ra trường làm gì
+    - tốt nghiệp [Marketing số](major_name) có dễ xin việc không
+    - Cơ hội việc làm của ngành [Khoa học máy tính AI Big Data](major_name)
+    - ngành [Khoa học máy tính AI Big Data](major_name) ra trường làm gì
+    - sinh viên [Khoa học máy tính AI Big Data](major_name) có thể làm việc ở đâu
+    - tốt nghiệp ngành [Khoa học máy tính AI Big Data](major_name) làm công việc gì
+    - cơ hội việc làm ngành [Thương mại điện tử](major_name)
+    - ngành [Thương mại điện tử](major_name) ra trường làm gì
+    - sinh viên [Thương mại điện tử](major_name) có thể làm việc ở đâu
+    - tốt nghiệp ngành [Thương mại điện tử](major_name) làm công việc gì
+
+- intent: ask_major_point
+  examples: |
+    - điểm chuẩn ngành [An toàn thông tin](major_name) là bao nhiêu
+    - ngành [An toàn thông tin](major_name) lấy bao nhiêu điểm
+    - điểm xét tuyển vào ngành [An toàn thông tin](major_name)
+    - điểm chuẩn của ngành [Vi mạch bán dẫn](major_name) năm nay
+    - ngành [Vi mạch bán dẫn](major_name) lấy điểm chuẩn bao nhiêu
+    - điểm xét tuyển ngành [Vi mạch bán dẫn](major_name) là bao nhiêu
+    - điểm chuẩn ngành [Marketing số](major_name) năm nay
+    - ngành [Marketing số](major_name) lấy bao nhiêu điểm
+    - điểm xét tuyển vào ngành [Marketing số](major_name)
+    - điểm chuẩn của ngành [Khoa học máy tính AI Big Data](major_name)
+    - ngành [Khoa học máy tính AI Big Data](major_name) lấy điểm chuẩn bao nhiêu
+    - điểm xét tuyển ngành [Khoa học máy tính AI Big Data](major_name) là bao nhiêu
+
+- intent: ask_major_tuition
+  examples: |
+    - tiền học phí ngành [An toàn thông tin](major_name) là bao nhiêu
+    - ngành [An toàn thông tin](major_name) có học phí như thế nào
+    - mức học phí của ngành [An toàn thông tin](major_name)
+    - ngành [Vi mạch bán dẫn](major_name) bao nhiêu tiền
+    - ngành [Vi mạch bán dẫn](major_name) có học phí là bao nhiêu
+    - mức học phí của ngành [Vi mạch bán dẫn](major_name)
+    - ngành [Marketing số](major_name) có học phí khoảng
+    - ngành [Marketing số](major_name) có học phí như thế nào
+    - mức học phí của ngành [Marketing số](major_name)
+    - ngành [Khoa học máy tính AI Big Data](major_name) có mức giá
+    - ngành [Khoa học máy tính AI Big Data](major_name) có học phí là bao nhiêu
+    - mức học phí của ngành [Khoa học máy tính AI Big Data](major_name)
+    - chi phí học tập ngành [Công nghệ thông tin](major_name)
+    - tiền học ngành [An toàn thông tin](major_name) là bao nhiêu
+    - phí đào tạo ngành [Marketing số](major_name)
+    - học phí một kỳ của ngành [Vi mạch bán dẫn](major_name)
+    - học phí một năm ngành [Khoa học máy tính AI Big Data](major_name)
+    - ngành [Công nghệ thông tin](major_name) học phí bao nhiêu
+    - [An toàn thông tin](major_name) tốn bao nhiêu tiền học
+    - [Marketing số](major_name) học tốn bao nhiêu tiền
+    - [Vi mạch bán dẫn](major_name) học phí một năm
+    - [Khoa học máy tính AI Big Data](major_name) học phí mỗi kỳ
+    - Học phí ngành [Thiết kế đồ họa](major_name) là bao nhiêu?
+    - Mức học phí của ngành [Quản trị kinh doanh số](major_name) năm nay thế nào?
+    - Trường có thu thêm phí nào khác ngoài học phí ngành [Truyền thông đa phương tiện](major_name) không?
+    - Cho tôi biết học phí ngành [Công nghệ truyền thông](major_name)?
+    - [Thương mại điện tử](major_name) có học phí khoảng bao nhiêu mỗi năm?
+    - Nếu theo học ngành [Marketing số](major_name), học phí mỗi kỳ là bao nhiêu?
+    - [Quản lý logistics và chuỗi cung ứng](major_name) có học phí đắt không?
+    - Mức học phí của ngành [Quản trị văn phòng](major_name) so với [Khoa học máy tính AI Big Data](major_name) thế nào?
+    - Ngành [Công nghệ thông tin](major_name) có các khoản phí khác ngoài học phí không?
+    - [Kỹ thuật phần mềm](major_name) có chính sách giảm học phí không?
+    - Học phí của ngành [Vi mạch bán dẫn](major_name) có giảm nếu học trực tuyến không?
+    - Học phí trung bình mỗi năm của ngành [Cơ điện tử](major_name) là bao nhiêu?
+    - Học phí ngành [Kỹ thuật điện, điện tử](major_name) thay đổi theo năm như thế nào?
+
+- intent: ask_major_criteria
+  examples: |   
+    - Chỉ tiêu ngành [Thiết kế đồ họa](major_name)
+    - Cho mình biết ngành [Quản trị kinh doanh số](major_name) lấy bao nhiêu sinh viên ạ
+    - Tư vấn cho mình chỉ tiêu của ngành [Truyền thông đa phương tiện](major_name) với ạ
+    - cho mình hỏi ngành [Công nghệ truyền thông](major_name) đào tạo những hệ nào
+    - chỉ tiêu của ngành [Thương mại điện tử](major_name) ra sao ạ
+    - Năm nay ngành [Marketing số](major_name) tuyển sinh bao nhiêu
+    - chỉ tiêu tuyển sinh [Marketing số](major_name) bao nhiêu
+    - Chỉ tiêu ngành [Quản lý logistics và chuỗi cung ứng](major_name)
+    - ngành [Quản trị văn phòng](major_name) lấy bao nhiêu sinh viên ạ
+    - Tư vấn cho mình chỉ tiêu của ngành [Khoa học máy tính AI Big Data](major_name) với ạ
+    - cho mình hỏi ngành [Mạng máy tính và truyền thông dữ liệu](major_name) đào tạo những hệ nào
+    - chỉ tiêu của ngành [Kỹ thuật phần mềm liên kết quốc tế](major_name) ra sao ạ
+    - năm nay ngành [Hệ thống thông tin](major_name) tuyển sinh bao nhiêu sinh viên ạ
+    - chỉ tiêu ngành [Kỹ thuật phần mềm](major_name)
+    - cho mình hỏi ngành [Kỹ thuật máy tính](major_name) lấy bao nhiêu sinh viên ạ
+    - cho mình chỉ tiêu của ngành [Công nghệ thông tin](major_name) với ạ
+    - cho mình hỏi ngành [Công nghệ thông tin chất lượng cao](major_name) đào tạo những hệ nào
+    - chỉ tiêu của ngành [Công nghệ thông tin quốc tế](major_name) ra sao ạ
+    - năm nay ngành [An toàn thông tin](major_name) tuyển sinh bao nhiêu sinh viên 
+    - [An toàn thông tin](major_name) tuyển sinh nhiều k
+    - chỉ tiêu ngành [Công nghệ ô tô](major_name)
+    - cho mình hỏi ngành [Kỹ thuật điện, điện tử](major_name) lấy bao nhiêu sinh viên ạ
+    - cho hỏi chỉ tiêu của ngành [Điện tử - viễn thông](major_name) với ạ
+    - cho mình hỏi ngành [Vi mạch bán dẫn](major_name) đào tạo những hệ nào
+    - chỉ tiêu của ngành [Tự động hóa](major_name) ra sao ạ
+    - năm nay ngành [Cơ điện tử](major_name) tuyển sinh bao nhiêu sinh viên ạ
+    - ngành [Thiết kế đồ họa](major_name) tuyển sinh bao nhiêu chỉ tiêu năm nay?
+    - năm nay trường tuyển bao nhiêu sinh viên cho ngành [Quản trị kinh doanh số](major_name)?
+    - tuyển sinh của ngành [Truyền thông đa phương tiện](major_name) thế nào ạ?
+    - ngành [Công nghệ truyền thông](major_name) có chỉ tiêu bao nhiêu sinh viên?
+    - ngành [Thương mại điện tử](major_name) lấy bao nhiêu sinh viên.
+    - mình muốn biết chỉ tiêu của ngành [Marketing số](major_name)
+    - ngành [Quản lý logistics và chuỗi cung ứng](major_name) chỉ tiêu
+    - ngành [Công nghệ thông tin chất lượng cao](major_name) chỉ tiêu
+    - năm nay ngành [Vi mạch bán dẫn](major_name) tuyển bao nhiêu sinh viên.
+    - [Vi mạch bán dẫn](major_name) có chỉ tiêu tuyển sinh bao nhiêu
+    - ngành [Kỹ thuật điện, điện tử](major_name) có chỉ tiêu tuyển sinh bao nhiêu?
+    - Số lượng sinh viên tuyển vào ngành [Công nghệ thông tin](major_name)
+    - Chỉ tiêu tuyển sinh ngành [An toàn thông tin](major_name) năm nay
+    - Ngành [Marketing số](major_name) tuyển bao nhiêu sinh viên
+
+- intent: ask_major_course_code
+  examples: |
+    - mã ngành của ngành [Thiết kế đồ họa](major_name) là gì?
+    - cho tôi biết mã ngành [Quản trị kinh doanh số](major_name)
+    - mã ngành của [Truyền thông đa phương tiện](major_name) là bao nhiêu?
+    - mã ngành [Công nghệ truyền thông](major_name)
+    - mã ngành của [Thương mại điện tử](major_name) là gì?
+    - ngành [Marketing số](major_name) có mã ngành
+    - mã ngành của [Marketing số](major_name)
+    - tôi cần biết mã ngành [Marketing số](major_name)
+    - [Quản lý logistics và chuỗi cung ứng](major_name) có mã ngành gì?
+    - bạn có thể cho tôi biết mã ngành [Quản trị văn phòng](major_name) không?
+    - mã ngành của ngành [Khoa học máy tính AI Big Data](major_name)?
+    - chương trình [Mạng máy tính và truyền thông dữ liệu](major_name) có mã ngành như nào?
+    - ngành [Kỹ thuật phần mềm liên kết quốc tế](major_name) có mã ngành gì?
+    - xin cho biết mã ngành của [Hệ thống thông tin](major_name)
+    - ngành [Kỹ thuật phần mềm](major_name) có mã ngành là gì?
+    - cần mã ngành của [Công nghệ thông tin](major_name)
+    - mã ngành [Công nghệ thông tin chất lượng cao](major_name) là gì?
+    - mã ngành [Công nghệ thông tin quốc tế](major_name)
+    - ngành [An toàn thông tin](major_name) có mã ngành 
+    - [An toàn thông tin](major_name) mã ngành là
+    - mã ngành của ngành [Công nghệ ô tô](major_name)?
+    - có thể cho tôi biết mã ngành của [Kỹ thuật điện, điện tử](major_name) không?
+    - mã ngành của ngành [Điện tử - viễn thông](major_name) là gì?
+    - xin mã ngành của ngành [Vi mạch bán dẫn](major_name)
+    - mã ngành của [Vi mạch bán dẫn](major_name)
+    - tìm mã ngành của ngành [Tự động hóa](major_name)
+    - mã ngành của [Cơ điện tử](major_name) là bao nhiêu?
+    - Ngành [Thiết kế đồ họa](major_name) có mã ngành bao nhiêu?
+    - Mã ngành của [Quản trị kinh doanh số](major_name) là gì?
+    - Em muốn biết mã ngành của ngành [Truyền thông đa phương tiện](major_name).
+    - Có thể biết về mã ngành của [Công nghệ truyền thông](major_name) không?
+    - Ngành [Thương mại điện tử](major_name) có mã ngành là gì vậy?
+    - Mã ngành của [Marketing số](major_name) là 
+    - Mã ngành chính thức của [Quản lý logistics và chuỗi cung ứng](major_name) là gì?
+    - Bạn có thể tìm giúp mình mã ngành của [Quản trị văn phòng](major_name) không?
+    - Ngành [Khoa học máy tính AI Big Data](major_name) mã ngành 
+    - mã ngành [Mạng máy tính và truyền thông dữ liệu](major_name)
+    - Ngành học [Kỹ thuật phần mềm liên kết quốc tế](major_name) được cấp mã ngành như thế nào?
+    - Cho mình biết về mã ngành của ngành [Hệ thống thông tin](major_name) với.
+    - mã ngành của ngành [Kỹ thuật phần mềm](major_name)
+    - Bạn có biết mã ngành được quy định cho ngành [Công nghệ thông tin](major_name) không?
+    - Cho mình xin mã ngành của [Công nghệ thông tin chất lượng cao](major_name) nhé!
+    - Ngành học [Công nghệ thông tin quốc tế](major_name) có mã ngành là gì vậy?
+    - Mã ngành đào tạo của ngành [An toàn thông tin](major_name) là
+    - mã ngành của [An toàn thông tin](major_name) 
+    - Ngành [Kỹ thuật điện, điện tử](major_name) có mã ngành là?
+    - Em muốn tra cứu mã ngành của [Điện tử - viễn thông](major_name), bạn có thể giúp không?
+    - Bạn có thể cho biết mã ngành của ngành [Vi mạch bán dẫn](major_name) không?
+    - cho mã ngành của [Vi mạch bán dẫn](major_name)
+    - [Vi mạch bán dẫn](major_name) có mã ngành gì
+    - Nếu em đăng ký ngành [Tự động hóa](major_name), mã ngành sẽ là gì?
+    - Mã ngành dành cho [Cơ điện tử](major_name) theo quy định là gì?
+    - Mã ngành tuyển sinh của [Công nghệ thông tin](major_name)
+    - Mã ngành xét tuyển [An toàn thông tin](major_name)
+    - Mã ngành đăng ký học [Marketing số](major_name)
+
+
+- intent: ask_major_subject_group
+  examples: |
+    - Tổ hợp môn cho ngành [Thiết kế đồ họa](major_name)
+    - Tôi muốn biết tổ hợp môn của [Quản trị kinh doanh số](major_name)
+    - tổ hợp môn của ngành [Truyền thông đa phương tiện](major_name)
+    - tổ hợp môn xét tuyển ngành [Công nghệ truyền thông](major_name)
+    - Cho biết ngành [Thương mại điện tử](major_name) này xét tuyển tổ hợp môn nào
+    - [Marketing số](major_name) xét tuyển tổ hợp như nào
+    - Ngành [Marketing số](major_name) tổ hợp môn gì
+    - Tổ hợp môn cho [Marketing số](major_name)
+    - Ngành [Quản lý logistis và chuỗi cung ứng](major_name) này có tổ hợp môn nào
+    - Cho biết [Quản trị văn phòng](major_name) tổ hợp môn
+    - Tổ hợp môn của ngành [Khoa học máy tính AI Big Data](major_name)
+    - Kể [Mạng máy tính và truyền thông dữ liệu](major_name) có tổ hợp môn của ngành này
+    - Mình muốn biết tổ hợp môn của [Kỹ thuật phần mềm liên kết quốc tế](major_name)
+    - Còn tổ hợp môn của [Hệ thống thông tin](major_name) thì sao?
+    - tổ hợp môn của [Kỹ thuật phần mềm](major_name)
+    - Tôi cần biết tổ hợp môn của [Công nghệ thông tin](major_name) 
+    - Vậy tổ hợp môn [Công nghệ thông tin chất lượng cao](major_name) thì như nào
+    - Ngành [Công nghệ thông tin quốc tế](major_name) có tổ hợp môn nào
+    - tổ hợp môn của [An toàn thông tin](major_name)
+    - [An toàn thông tin](major_name) có tổ hợp môn là
+    - ngành [An toàn thông tin](major_name) thì tổ hợp môn ra sao
+    - Tổ hợp môn của [Công nghệ ô tô](major_name)
+    - Có những tổ hợp môn nào [Kỹ thuật điện, điện tử](major_name)
+    - [Điện tử - viễn thông](major_name) tổ hợp môn
+    - Tổ hợp môn để thi vào ngành [Vi mạch bán dẫn](major_name) này
+    - [Vi mạch bán dẫn](major_name) có tổ hợp môn gì
+    - ngành [Vi mạch bán dẫn](major_name) có tổ hợp môn là
+    - Mình muốn biết tổ hợp môn thi vào ngành [Tự động hóa](major_name)
+    - Cho biết tổ hợp môn thì vào [Cơ điện tử](major_name) 
+    - Ngành [Kỹ thuật máy tính](major_name) xét tuyển theo tổ hợp nào?
+    - [Kỹ thuật máy tính](major_name) xét tuyển tổ hợp môn nào
+    - Tôi muốn biết về tổ hợp môn của ngành [Kỹ thuật máy tính](major_name)
+    - Ngành [Kỹ thuật máy tính](major_name) có thể xét tuyển theo những tổ hợp nào?
+    - Những tổ hợp môn nào có thể xét tuyển vào ngành [Kỹ thuật máy tính](major_name)?
+    - Ngành [Kỹ thuật máy tính](major_name) có thể xét tuyển theo tổ hợp môn nào?

@@ -1,0 +1,221 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - ask_ability
+  - ask_major_course_code
+  - ask_major_name
+  - ask_industry_group
+  - ask_major_industry_group
+  - ask_major_type_edu
+  - ask_major_point_transcript
+  - ask_major_point
+  - ask_major_career
+  - ask_major_tuition
+  - ask_major_subject_group
+  - ask_major_criteria
+  - ask_major_link_major
+  - ask_major_info 
+  - ask_major_name_list_by_point 
+  - ask_major_name_list_by_subject_group
+  # - fall_back
+  - ask_school_name
+  - ask_admission_method
+  - ask_school_code
+  - ask_contact_info
+  - ask_dkxt
+  - ask_faq_1
+  - ask_faq_2
+  - ask_faq_3
+  - ask_faq_4
+
+entities:
+  - major_name
+  - user_subject_group
+  - user_point
+  - industry_group
+
+slots:
+  major_name:
+    type: text
+    influence_conversation: true
+    mappings:
+    - type: from_entity
+      entity: major_name
+
+  user_point:
+    type: float
+    influence_conversation: true
+    mappings:
+    - type: from_entity
+      entity: user_point
+
+  user_subject_group:
+    type: text
+    influence_conversation: true
+    mappings:
+    - type: from_entity
+      entity: user_subject_group
+
+  industry_group:
+    type: text
+    influence_conversation: true
+    mappings:
+    - type: from_entity
+      entity: industry_group 
+
+responses:
+  utter_greet:
+  - text: |
+      Chào bạn, mình là chatbot tư vấn tuyển sinh.
+      Bạn muốn biết thông tin gì về trường hay ngành học của trường không?
+  utter_ask_school_code:
+  - text: |
+      Mã trường là: DTC.
+      Bạn muốn hỏi thêm gì nữa không?
+  - text: |
+      DTC là mã trường.
+      Bạn muốn hỏi thêm gì nữa không?
+  - text: | 
+      Trường có mã là: DTC.
+      Bạn có thể hỏi để mình tư vấn cho!
+
+  utter_ask_faq_4:
+  - text: |
+      Quy chế tuyển sinh gồm:
+      1. Thông tư số 08/2022/TT-BGDĐT: https://tuyensinh.ictu.edu.vn/wp-content/uploads/2023/04/1.-Thong-tu-082022-Quy-che-TS.pdf
+      2. Thông tư số 10/2023/TT-BGDĐT: https://tuyensinh.ictu.edu.vn/wp-content/uploads/2023/04/TT10-bgddt.pdf
+      3. Quyết định số 999/QĐ-ĐHTN: https://tuyensinh.ictu.edu.vn/wp-content/uploads/2023/04/2.-QD-999_Ban-hanh-Quy-che-tuyen-sinh-DH-CD-cua-DHTN.pdf
+      4. Quyết định số 438/QĐ-ĐHCNTT&TT: https://tuyensinh.ictu.edu.vn/wp-content/uploads/2023/04/QC-TUYEN-SINH-DH-2023.pdf
+      5. Công văn 365/ĐHCNTT&TT: https://tuyensinh.ictu.edu.vn/cong-van-365-dhcntttt/
+      Ngoài ra, bạn muốn hỏi thêm thông tin về ngành học của trường không?
+  utter_ask_faq_3:
+  - text: |
+      Bạn muốn tư vấn trực tiếp thì hãy vào đường dẫn này và điển thông tin để được tư vấn kĩ hơn.
+      https://tuyensinh.ictu.edu.vn
+      Bạn có thắc mắc liên quan đến tư vấn tuyển sinh có thể tôi giúp được cho bạn!
+  utter_ask_faq_2:
+  - text: |
+      Biểu mẫu đăng ký xét tuyển đại học gồm:
+      1. Đăng ký tuyển sinh đại học liên thông.
+      https://tuyensinh.ictu.edu.vn/wp-content/uploads/2021/04/4.-Phieu-dk-tuyen-sinh-DHLT.pdf
+      2. Đăng ký tuyển sinh đại học văn bằng 2.
+      https://tuyensinh.ictu.edu.vn/wp-content/uploads/2021/04/6.-Phieu-dk-tuyen-sinh-VB2.pdf
+      3. Đăng ký tuyển sinh đại học vừa học vừa làm (VHVL).
+      https://tuyensinh.ictu.edu.vn/wp-content/uploads/2021/04/5.-Phieu-dk-tuyen-sinh-DH-VLVH.pdf
+      4. Mẫu sơ yếu lý lịch.
+      https://tuyensinh.ictu.edu.vn/wp-content/uploads/2021/04/3.-Mau-SYLL.pdf
+      Bạn có thể tham khảo mấy mẫu trên xem mẫu nào bạn cần tìm kiếm, nếu có thắc gì có thể hỏi thêm tôi.
+      
+  utter_ask_faq_1:
+  - text: |
+      Hiện tại trường có 2 biễu mẫu nhập học:
+      1. Biểu mẫu lý lịch hồ sơ sinh viên bản PDF dùng cho sinh viên trúng tuyển vào Trường Đại CNTT&TT- Đại học Thái Nguyên: https://tuyensinh.ictu.edu.vn/wp-content/uploads/2021/04/Mau-ho-so-ly-lich-HSSV-DH-CNTTTT.pdf
+      2. Biểu mẫu lý lịch hồ sơ sinh viên bản Word dùng cho sinh viên trúng tuyển vào Trường Đại CNTT&TT- Đại học Thái Nguyên: https://tuyensinh.ictu.edu.vn/wp-content/uploads/2021/04/Mau-ho-so-ly-lich-HSSV-2021.doc
+      Bạn cần biết thêm thông tin về tuyển sinh hãy hỏi tôi!
+  utter_ask_dkxt:
+  - text: |
+      Nếu bạn muốn đăng ký xét tuyển liên hệ với cán bộ tuyển sinh để được tư vấn theo số ĐT hoặc Zalo: 0981336628 – 0981336629.
+      Bạn còn muốn biết thêm thông tin gì không?
+  - text: |
+      Đăng ký xét tuyển thì bạn hãy liên hệ với cán bộ tuyển sinh để được tư vấn chi tiết theo số ĐT hoặc Zalo: 0981336628 – 0981336629.
+      Bạn còn muốn biết thêm thông tin gì không?
+  utter_ask_contact_info:
+  - text: |
+      Một số thông tin liên hệ của trường:
+        – Địa chỉ: Đường Z115, Quyết Thắng, TP Thái Nguyên, tỉnh Thái Nguyên.
+        – Hotline: 0981 33 66 28 – 0981 33 66 29.
+        – Website: https://tuyensinh.ictu.edu.vn
+        – Email: tuyensinh@ictu.edu.vn
+        – Facebook: https://fb.com/ictu.vn
+      Nếu bạn muốn biết thêm thông tin tư vấn tuyển sinh về ngành học, mã ngành, học phí hãy hỏi thêm! 
+
+  - text: |
+      Trung tâm Truyền thông, Tuyển sinh và Hỗ trợ sinh viên – Trường Đại học Công nghệ Thông tin và Truyền thông
+        – Địa chỉ: Đường Z115, Quyết Thắng, TP Thái Nguyên, tỉnh Thái Nguyên.
+        – Hotline: 0981 33 66 28 – 0981 33 66 29.
+        – Website: https://tuyensinh.ictu.edu.vn
+        – Email: tuyensinh@ictu.edu.vn
+        – Facebook: https://fb.com/ictu.vn
+      Nếu bạn muốn biết thêm thông tin gì hãy hỏi thêm!
+  utter_ask_admission_method:
+  - text: |
+      Các phương thức xét tuyển:
+      1. Xét tuyển theo kết quả học bạ THPT.
+      2. Xét tuyển theo kết quả thi tốt nghiệp THPT.
+      3. Xét tuyển theo kết quả đánh giá năng lực V-SAT-TNU.
+      4. Tuyển thẳng thí sinh theo quy chế của Bộ GDĐT.
+      Bạn còn muốn biết thêm thông tin về tuyển sinh như ngành, điểm chuẩn, học phí không?
+  - text: |
+      Phương thức xét tuyển của trường:
+      1. Xét tuyển theo kết quả học bạ THPT.
+      2. Xét tuyển theo kết quả thi tốt nghiệp THPT.
+      3. Xét tuyển theo kết quả đánh giá năng lực V-SAT-TNU.
+      4. Tuyển thẳng thí sinh theo quy chế của Bộ GDĐT.
+      Bạn còn muốn biết thêm thông tin về tuyển sinh như ngành, điểm chuẩn, học phí không?   
+
+  utter_ask_school_name:
+  - text: |
+      Tên của trường là: Trường Đại học Công nghệ thông tin và truyền thông - Đại học Thái Nguyên.
+      Bạn muốn hỏi thông tin gì về tư vấn tuyển sinh hãy hỏi mình nhé!
+  - text: |
+      Trường Đại học Công nghệ thông tin và truyền thông - Đại học Thái Nguyên.
+      Mình sẽ hỗ trợ giúp bạn về tư vấn tuyển sinh nên có gì thắc mắc hãy hỏi mình.
+  - text: |
+      Tên trường: Trường Đại học Công nghệ thông tin và truyền thông - Đại học Thái Nguyên.
+      Nếu bạn cần thông tin gì có thể hỏi thêm.
+
+  utter_ask_ability:
+  - text: |
+      Mình là chatbot tư vấn tuyển sinh, mình có thể giúp bạn với các thông tin về:
+      - Ngành học, mã ngành, điểm chuẩn.
+      - Hệ đào tạo, học phí, chỉ tiêu tuyển sinh.
+      - Cơ hội nghề nghiệp sau khi tốt nghiệp.
+      - Hướng dẫn tìm ngành phù hợp theo điểm hoặc tổ hợp xét tuyển.
+      Bạn cần hỗ trợ gì cụ thể không?
+
+  - text: |
+      Chào bạn! Mình là trợ lý ảo hỗ trợ tư vấn tuyển sinh. Mình có thể giúp bạn tra cứu:
+      - Thông tin các ngành học tại trường.
+      - Điểm chuẩn xét tuyển theo từng ngành.
+      - Học phí, chương trình đào tạo, và cơ hội việc làm.
+      Bạn đang quan tâm đến ngành nào?
+
+  - text: |
+      Mình có thể giúp bạn với các thông tin tuyển sinh như:
+      - Danh sách ngành học và mã ngành.
+      - Điểm xét tuyển học bạ, điểm chuẩn THPT.
+      - Tư vấn chọn ngành phù hợp với sở thích và khả năng của bạn
+      Bạn có muốn biết thêm về ngành nào không?
+
+  - text: |
+      Xin chào! Mình là chatbot tư vấn tuyển sinh. Bạn có thể hỏi mình về:
+      - Ngành học, khối xét tuyển và phương thức tuyển sinh.
+      - Mức học phí của từng ngành.
+      - Cơ hội nghề nghiệp sau khi tốt nghiệp.
+      Bạn muốn tìm hiểu thông tin gì trước?
+
+actions:
+  - base_major_action
+  - action_ask_major_course_code 
+  - action_ask_major_name
+  - action_ask_major_info
+  - action_ask_major_industry_group
+  - action_ask_major_type_edu
+  - action_ask_major_point_transcript
+  - action_ask_major_point
+  - action_ask_major_career
+  - action_ask_major_tuition
+  - action_ask_major_subject_group
+  - action_ask_major_criteria
+  - action_ask_major_link_major
+  - action_ask_major_name_list_by_point
+  - action_ask_major_name_list_by_subject_group
+  - action_call_llm
+
+
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

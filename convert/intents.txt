@@ -1,0 +1,46 @@
+- ask_ability  0
+- ask_major_course_code 0 
+- ask_major_name 0
+- ask_major_industry_group 0
+- ask_major_type_edu 1
+- ask_major_point 0
+- ask_major_career 0 
+- ask_major_tuition 0 
+- ask_major_subject_group 0
+- ask_major_criteria 0
+- ask_major_link_major 0
+- ask_major_info 1
+- ask_major_name_list_by_point 1
+- ask_major_name_list_by_subject_group 1
+- faq_other 1111
+- fall_back 1
+- out_of_story 0 
+
+
+
+# - intent: ask_major_point_transcript
+#   examples: |   
+#     Thiết kế đồ họa
+#     Quản trị kinh doanh số
+#     Truyền thông đa phương tiện
+#     Công nghệ truyền thông
+#     Thương mại điện tử
+#     Marketing số
+#     Quản lý logistis và chuỗi cung ứng
+#     Quản trị văn phòng
+#     Khoa học máy tính (AI & Big Data)
+#     Mạng máy tính và truyền thông dữ liệu
+#     Kỹ thuật phần mềm liên kết quốc tế - KNU
+#     Hệ thống thông tin
+#     Kỹ thuật phần mềm
+#     Kỹ thuật máy tính
+#     Công nghệ thông tin 
+#     Công nghệ thông tin chất lượng cao
+#     Công nghệ thông tin quốc tế
+#     An toàn thông tin
+#     Công nghệ ô tô
+#     Kỹ thuật điện, điện tử
+#     Điện tử - viễn thông
+#     Vi mạch bán dẫn
+#     Tự động hóa
+#     Cơ điện tử  

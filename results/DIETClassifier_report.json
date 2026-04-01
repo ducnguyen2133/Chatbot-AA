@@ -1,0 +1,49 @@
+{
+  "major_name": {
+    "precision": 0.9953106682297772,
+    "recall": 1.0,
+    "f1-score": 0.9976498237367802,
+    "support": 1698,
+    "confused_with": {}
+  },
+  "user_subject_group": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 50,
+    "confused_with": {}
+  },
+  "industry_group": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 135,
+    "confused_with": {}
+  },
+  "user_point": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 48,
+    "confused_with": {}
+  },
+  "micro avg": {
+    "precision": 0.9958741619391439,
+    "recall": 1.0,
+    "f1-score": 0.9979328165374677,
+    "support": 1931
+  },
+  "macro avg": {
+    "precision": 0.9988276670574443,
+    "recall": 1.0,
+    "f1-score": 0.999412455934195,
+    "support": 1931
+  },
+  "weighted avg": {
+    "precision": 0.9958764964547704,
+    "recall": 1.0,
+    "f1-score": 0.9979334027473086,
+    "support": 1931
+  },
+  "accuracy": 0.9988283538371412
+}

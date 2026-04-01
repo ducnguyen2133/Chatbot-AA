@@ -1,0 +1,34 @@
+[
+  {
+    "text": "Tôi quan tâm đến ngành Tự động hóa",
+    "intent": "ask_major_info",
+    "intent_prediction": {
+      "name": "ask_major_link_major",
+      "confidence": 0.9781007766723633
+    }
+  },
+  {
+    "text": "An toàn thông tin dào tạo như nào",
+    "intent": "ask_major_type_edu",
+    "intent_prediction": {
+      "name": "ask_major_info",
+      "confidence": 0.391876220703125
+    }
+  },
+  {
+    "text": "Ngành Kỹ thuật phần mềm liên kết quốc tế như thế nào",
+    "intent": "ask_major_info",
+    "intent_prediction": {
+      "name": "ask_major_link_major",
+      "confidence": 0.7337397336959839
+    }
+  },
+  {
+    "text": "ngành Khoa học máy tính AI Big Data có mức giá",
+    "intent": "ask_major_tuition",
+    "intent_prediction": {
+      "name": "ask_major_course_code",
+      "confidence": 0.7309507727622986
+    }
+  }
+]

@@ -1,0 +1,990 @@
+{
+    "Thiết kế đồ họa": {
+        "major_name": "Thiết kế đồ họa",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "THIẾT KẾ ĐỒ HỌA": {
+        "major_name": "Thiết kế đồ họa",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "thiết kế đồ họa": {
+        "major_name": "Thiết kế đồ họa",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "THIET KE DO HOA": {
+        "major_name": "Thiết kế đồ họa",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "thiet ke do hoa": {
+        "major_name": "Thiết kế đồ họa",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "THIETKEDOHOA": {
+        "major_name": "Thiết kế đồ họa",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "thietkedohoa": {
+        "major_name": "Thiết kế đồ họa",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "TKĐH": {
+        "major_name": "Thiết kế đồ họa",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "tkđh": {
+        "major_name": "Thiết kế đồ họa",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "TKDH": {
+        "major_name": "Thiết kế đồ họa",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "tkdh": {
+        "major_name": "Thiết kế đồ họa",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "Quản trị kinh doanh số": {
+        "major_name": "Quản trị kinh doanh số",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "QUẢN TRỊ KINH DOANH SỐ": {
+        "major_name": "Quản trị kinh doanh số",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "quản trị kinh doanh số": {
+        "major_name": "Quản trị kinh doanh số",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "QUAN TRI KINH DOANH SO": {
+        "major_name": "Quản trị kinh doanh số",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "quan tri kinh doanh so": {
+        "major_name": "Quản trị kinh doanh số",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "QUANTRIKINHDOANHSO": {
+        "major_name": "Quản trị kinh doanh số",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "quantrikinhdoanhso": {
+        "major_name": "Quản trị kinh doanh số",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "QTKDS": {
+        "major_name": "Quản trị kinh doanh số",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "qtkds": {
+        "major_name": "Quản trị kinh doanh số",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "Truyền thông đa phương tiện": {
+        "major_name": "Truyền thông đa phương tiện",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "TRUYỀN THÔNG ĐA PHƯƠNG TIỆN": {
+        "major_name": "Truyền thông đa phương tiện",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "truyền thông đa phương tiện": {
+        "major_name": "Truyền thông đa phương tiện",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "TRUYEN THONG DA PHUONG TIEN": {
+        "major_name": "Truyền thông đa phương tiện",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "truyen thong da phuong tien": {
+        "major_name": "Truyền thông đa phương tiện",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "TRUYENTHONGDAPHUONGTIEN": {
+        "major_name": "Truyền thông đa phương tiện",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "truyenthongdaphuongtien": {
+        "major_name": "Truyền thông đa phương tiện",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "TTĐPT": {
+        "major_name": "Truyền thông đa phương tiện",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "ttđpt": {
+        "major_name": "Truyền thông đa phương tiện",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "TTDPT": {
+        "major_name": "Truyền thông đa phương tiện",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "ttdpt": {
+        "major_name": "Truyền thông đa phương tiện",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "Công nghệ truyền thông": {
+        "major_name": "Công nghệ truyền thông",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "CÔNG NGHỆ TRUYỀN THÔNG": {
+        "major_name": "Công nghệ truyền thông",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "công nghệ truyền thông": {
+        "major_name": "Công nghệ truyền thông",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "CONG NGHE TRUYEN THONG": {
+        "major_name": "Công nghệ truyền thông",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "cong nghe truyen thong": {
+        "major_name": "Công nghệ truyền thông",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "CONGNGHETRUYENTHONG": {
+        "major_name": "Công nghệ truyền thông",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "congnghetruyenthong": {
+        "major_name": "Công nghệ truyền thông",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "tt": {
+        "major_name": "Công nghệ truyền thông",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "TT": {
+        "major_name": "Công nghệ truyền thông",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "truyền thông": {
+        "major_name": "Công nghệ truyền thông",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "Truyền thông": {
+        "major_name": "Công nghệ truyền thông",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "cn truyền thông": {
+        "major_name": "Công nghệ truyền thông",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "cntthông": {
+        "major_name": "Công nghệ truyền thông",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí"
+    },
+    "Thương mại điện tử": {
+        "major_name": "Thương mại điện tử",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "THƯƠNG MẠI ĐIỆN TỬ": {
+        "major_name": "Thương mại điện tử",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "thương mại điện tử": {
+        "major_name": "Thương mại điện tử",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "THUONG MAI DIEN TU": {
+        "major_name": "Thương mại điện tử",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "thuong mai dien tu": {
+        "major_name": "Thương mại điện tử",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "THUONGMAIDIENTU": {
+        "major_name": "Thương mại điện tử",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "thuongmaidientu": {
+        "major_name": "Thương mại điện tử",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "TMĐT": {
+        "major_name": "Thương mại điện tử",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "tmđt": {
+        "major_name": "Thương mại điện tử",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "TMDT": {
+        "major_name": "Thương mại điện tử",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "tmdt": {
+        "major_name": "Thương mại điện tử",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "Marketing số": {
+        "major_name": "Marketing số",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "MARKETING SỐ": {
+        "major_name": "Marketing số",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "marketing số": {
+        "major_name": "Marketing số",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "MARKETING SO": {
+        "major_name": "Marketing số",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "marketing so": {
+        "major_name": "Marketing số",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "MARKETINGSO": {
+        "major_name": "Marketing số",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "marketingso": {
+        "major_name": "Marketing số",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "MS": {
+        "major_name": "Marketing số",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "ms": {
+        "major_name": "Marketing số",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "Quản lý logistics và chuỗi cung ứng": {
+        "major_name": "Quản lý logistics và chuỗi cung ứng",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "QUẢN LÝ LOGISTICS VÀ CHUỖI CUNG ỨNG": {
+        "major_name": "Quản lý logistics và chuỗi cung ứng",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "quản lý logistics và chuỗi cung ứng": {
+        "major_name": "Quản lý logistics và chuỗi cung ứng",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "QUAN LY LOGISTICS VA CHUOI CUNG UNG": {
+        "major_name": "Quản lý logistics và chuỗi cung ứng",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "quan ly logistics va chuoi cung ung": {
+        "major_name": "Quản lý logistics và chuỗi cung ứng",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "QUANLYLOGISTICSVACHUOICUNGUNG": {
+        "major_name": "Quản lý logistics và chuỗi cung ứng",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "quanlylogisticsvachuoicungung": {
+        "major_name": "Quản lý logistics và chuỗi cung ứng",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "QLLVCCỨ": {
+        "major_name": "Quản lý logistics và chuỗi cung ứng",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "qllvccứ": {
+        "major_name": "Quản lý logistics và chuỗi cung ứng",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "QLLVCCU": {
+        "major_name": "Quản lý logistics và chuỗi cung ứng",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "qllvccu": {
+        "major_name": "Quản lý logistics và chuỗi cung ứng",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "Quản trị văn phòng": {
+        "major_name": "Quản trị văn phòng",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "QUẢN TRỊ VĂN PHÒNG": {
+        "major_name": "Quản trị văn phòng",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "quản trị văn phòng": {
+        "major_name": "Quản trị văn phòng",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "QUAN TRI VAN PHONG": {
+        "major_name": "Quản trị văn phòng",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "quan tri van phong": {
+        "major_name": "Quản trị văn phòng",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "QUANTRIVANPHONG": {
+        "major_name": "Quản trị văn phòng",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "quantrivanphong": {
+        "major_name": "Quản trị văn phòng",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "QTVP": {
+        "major_name": "Quản trị văn phòng",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "qtvp": {
+        "major_name": "Quản trị văn phòng",
+        "industry_group": "Kinh tế - Quản trị số"
+    },
+    "Khoa học máy tính": {
+        "major_name": "Khoa học máy tính (AI & Big Data)",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "KHOA HỌC MÁY TÍNH": {
+        "major_name": "Khoa học máy tính (AI & Big Data)",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "khoa học máy tính": {
+        "major_name": "Khoa học máy tính (AI & Big Data)",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "KHOA HOC MAY TINH": {
+        "major_name": "Khoa học máy tính (AI & Big Data)",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "khoa hoc may tinh": {
+        "major_name": "Khoa học máy tính (AI & Big Data)",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "KHOAHOCMAYTINH": {
+        "major_name": "Khoa học máy tính (AI & Big Data)",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "khoahocmaytinh": {
+        "major_name": "Khoa học máy tính (AI & Big Data)",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "KHMT": {
+        "major_name": "Khoa học máy tính (AI & Big Data)",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "khmt": {
+        "major_name": "Khoa học máy tính (AI & Big Data)",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "AI": {
+        "major_name": "Khoa học máy tính (AI & Big Data)",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "BIG DATA": {
+        "major_name": "Khoa học máy tính (AI & Big Data)",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "bigdata": {
+        "major_name": "Khoa học máy tính (AI & Big Data)",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "ai va bigdata": {
+        "major_name": "Khoa học máy tính (AI & Big Data)",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "AIBIGDATA": {
+        "major_name": "Khoa học máy tính (AI & Big Data)",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "Ai BigData": {
+        "major_name": "Khoa học máy tính (AI & Big Data)",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "ai big data": {
+        "major_name": "Khoa học máy tính (AI & Big Data)",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "AI BIGDATA": {
+        "major_name": "Khoa học máy tính (AI & Big Data)",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "ai bigdata": {
+        "major_name": "Khoa học máy tính (AI & Big Data)",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "Mạng máy tính và truyền thông dữ liệu": {
+        "major_name": "Mạng máy tính và truyền thông dữ liệu",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "MẠNG MÁY TÍNH VÀ TRUYỀN THÔNG DỮ LIỆU": {
+        "major_name": "Mạng máy tính và truyền thông dữ liệu",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "mạng máy tính và truyền thông dữ liệu": {
+        "major_name": "Mạng máy tính và truyền thông dữ liệu",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "MANG MAY TINH VA TRUYEN THONG DU LIEU": {
+        "major_name": "Mạng máy tính và truyền thông dữ liệu",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "mang may tinh va truyen thong du lieu": {
+        "major_name": "Mạng máy tính và truyền thông dữ liệu",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "MANGMAYTINHVATRUYENTHONGDULIEU": {
+        "major_name": "Mạng máy tính và truyền thông dữ liệu",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "mangmaytinhvatruyenthongdulieu": {
+        "major_name": "Mạng máy tính và truyền thông dữ liệu",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "MMTVTTDL": {
+        "major_name": "Mạng máy tính và truyền thông dữ liệu",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "mmtvttdl": {
+        "major_name": "Mạng máy tính và truyền thông dữ liệu",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "Kỹ thuật phần mềm liên kết quốc tế - KNU": {
+        "major_name": "Kỹ thuật phần mềm liên kết quốc tế - KNU",
+        "industry_group": "Liên kết quốc tế - Chất lượng cao"
+    },
+    "KỸ THUẬT PHẦN MỀM LIÊN KẾT QUỐC TẾ - KNU": {
+        "major_name": "Kỹ thuật phần mềm liên kết quốc tế - KNU",
+        "industry_group": "Liên kết quốc tế - Chất lượng cao"
+    },
+    "kỹ thuật phần mềm liên kết quốc tế - knu": {
+        "major_name": "Kỹ thuật phần mềm liên kết quốc tế - KNU",
+        "industry_group": "Liên kết quốc tế - Chất lượng cao"
+    },
+    "KY THUAT PHAN MEM LIEN KET QUOC TE - KNU": {
+        "major_name": "Kỹ thuật phần mềm liên kết quốc tế - KNU",
+        "industry_group": "Liên kết quốc tế - Chất lượng cao"
+    },
+    "ky thuat phan mem lien ket quoc te - knu": {
+        "major_name": "Kỹ thuật phần mềm liên kết quốc tế - KNU",
+        "industry_group": "Liên kết quốc tế - Chất lượng cao"
+    },
+    "KYTHUATPHANMEMLIENKETQUOCTE-KNU": {
+        "major_name": "Kỹ thuật phần mềm liên kết quốc tế - KNU",
+        "industry_group": "Liên kết quốc tế - Chất lượng cao"
+    },
+    "kythuatphanmemlienketquocte-knu": {
+        "major_name": "Kỹ thuật phần mềm liên kết quốc tế - KNU",
+        "industry_group": "Liên kết quốc tế - Chất lượng cao"
+    },
+    "KTPMLKQT-K": {
+        "major_name": "Kỹ thuật phần mềm liên kết quốc tế - KNU",
+        "industry_group": "Liên kết quốc tế - Chất lượng cao"
+    },
+    "ktpmlkqt-k": {
+        "major_name": "Kỹ thuật phần mềm liên kết quốc tế - KNU",
+        "industry_group": "Liên kết quốc tế - Chất lượng cao"
+    },
+    "Hệ thống thông tin": {
+        "major_name": "Hệ thống thông tin",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "HỆ THỐNG THÔNG TIN": {
+        "major_name": "Hệ thống thông tin",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "hệ thống thông tin": {
+        "major_name": "Hệ thống thông tin",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "HE THONG THONG TIN": {
+        "major_name": "Hệ thống thông tin",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "he thong thong tin": {
+        "major_name": "Hệ thống thông tin",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "HETHONGTHONGTIN": {
+        "major_name": "Hệ thống thông tin",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "hethongthongtin": {
+        "major_name": "Hệ thống thông tin",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "HTTT": {
+        "major_name": "Hệ thống thông tin",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "httt": {
+        "major_name": "Hệ thống thông tin",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "Kỹ thuật máy tính": {
+        "major_name": "Kỹ thuật máy tính",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "KỸ THUẬT MÁY TÍNH": {
+        "major_name": "Kỹ thuật máy tính",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "kỹ thuật máy tính": {
+        "major_name": "Kỹ thuật máy tính",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "KY THUAT MAY TINH": {
+        "major_name": "Kỹ thuật máy tính",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "ky thuat may tinh": {
+        "major_name": "Kỹ thuật máy tính",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "KYTHUATMAYTINH": {
+        "major_name": "Kỹ thuật máy tính",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "kythuatmaytinh": {
+        "major_name": "Kỹ thuật máy tính",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "KTMT": {
+        "major_name": "Kỹ thuật máy tính",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "ktmt": {
+        "major_name": "Kỹ thuật máy tính",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "Kỹ thuật phần mềm": {
+        "major_name": "Kỹ thuật phần mềm",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "KỸ THUẬT PHẦN MỀM": {
+        "major_name": "Kỹ thuật phần mềm",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "kỹ thuật phần mềm": {
+        "major_name": "Kỹ thuật phần mềm",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "KY THUAT PHAN MEM": {
+        "major_name": "Kỹ thuật phần mềm",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "ky thuat phan mem": {
+        "major_name": "Kỹ thuật phần mềm",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "KYTHUATPHANMEM": {
+        "major_name": "Kỹ thuật phần mềm",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "kythuatphanmem": {
+        "major_name": "Kỹ thuật phần mềm",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "KTPM": {
+        "major_name": "Kỹ thuật phần mềm",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "ktpm": {
+        "major_name": "Kỹ thuật phần mềm",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "Công nghệ thông tin": {
+        "major_name": "Công nghệ thông tin",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "CÔNG NGHỆ THÔNG TIN": {
+        "major_name": "Công nghệ thông tin",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "công nghệ thông tin": {
+        "major_name": "Công nghệ thông tin",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "CONG NGHE THONG TIN": {
+        "major_name": "Công nghệ thông tin",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "cong nghe thong tin": {
+        "major_name": "Công nghệ thông tin",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "CONGNGHETHONGTIN": {
+        "major_name": "Công nghệ thông tin",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "congnghethongtin": {
+        "major_name": "Công nghệ thông tin",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "cntt": {
+        "major_name": "Công nghệ thông tin",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "CNTT": {
+        "major_name": "Công nghệ thông tin",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "Công nghệ thông tin chất lượng cao": {
+        "major_name": "Công nghệ thông tin chất lượng cao",
+        "industry_group": "Liên kết quốc tế - Chất lượng cao"
+    },
+    "CÔNG NGHỆ THÔNG TIN CHẤT LƯỢNG CAO": {
+        "major_name": "Công nghệ thông tin chất lượng cao",
+        "industry_group": "Liên kết quốc tế - Chất lượng cao"
+    },
+    "công nghệ thông tin chất lượng cao": {
+        "major_name": "Công nghệ thông tin chất lượng cao",
+        "industry_group": "Liên kết quốc tế - Chất lượng cao"
+    },
+    "CONG NGHE THONG TIN CHAT LUONG CAO": {
+        "major_name": "Công nghệ thông tin chất lượng cao",
+        "industry_group": "Liên kết quốc tế - Chất lượng cao"
+    },
+    "cong nghe thong tin chat luong cao": {
+        "major_name": "Công nghệ thông tin chất lượng cao",
+        "industry_group": "Liên kết quốc tế - Chất lượng cao"
+    },
+    "CONGNGHETHONGTINCHATLUONGCAO": {
+        "major_name": "Công nghệ thông tin chất lượng cao",
+        "industry_group": "Liên kết quốc tế - Chất lượng cao"
+    },
+    "congnghethongtinchatluongcao": {
+        "major_name": "Công nghệ thông tin chất lượng cao",
+        "industry_group": "Liên kết quốc tế - Chất lượng cao"
+    },
+    "CNTTCLC": {
+        "major_name": "Công nghệ thông tin chất lượng cao",
+        "industry_group": "Liên kết quốc tế - Chất lượng cao"
+    },
+    "cntt clc": {
+        "major_name": "Công nghệ thông tin chất lượng cao",
+        "industry_group": "Liên kết quốc tế - Chất lượng cao"
+    },
+    "Công nghệ thông tin quốc tế": {
+        "major_name": "Công nghệ thông tin quốc tế",
+        "industry_group": "Liên kết quốc tế - Chất lượng cao"
+    },
+    "CÔNG NGHỆ THÔNG TIN QUỐC TẾ": {
+        "major_name": "Công nghệ thông tin quốc tế",
+        "industry_group": "Liên kết quốc tế - Chất lượng cao"
+    },
+    "công nghệ thông tin quốc tế": {
+        "major_name": "Công nghệ thông tin quốc tế",
+        "industry_group": "Liên kết quốc tế - Chất lượng cao"
+    },
+    "CONG NGHE THONG TIN QUOC TE": {
+        "major_name": "Công nghệ thông tin quốc tế",
+        "industry_group": "Liên kết quốc tế - Chất lượng cao"
+    },
+    "cong nghe thong tin quoc te": {
+        "major_name": "Công nghệ thông tin quốc tế",
+        "industry_group": "Liên kết quốc tế - Chất lượng cao"
+    },
+    "CONGNGHETHONGTINQUOCTE": {
+        "major_name": "Công nghệ thông tin quốc tế",
+        "industry_group": "Liên kết quốc tế - Chất lượng cao"
+    },
+    "congnghethongtinquocte": {
+        "major_name": "Công nghệ thông tin quốc tế",
+        "industry_group": "Liên kết quốc tế - Chất lượng cao"
+    },
+    "CNTTQT": {
+        "major_name": "Công nghệ thông tin quốc tế",
+        "industry_group": "Liên kết quốc tế - Chất lượng cao"
+    },
+    "cnttqt": {
+        "major_name": "Công nghệ thông tin quốc tế",
+        "industry_group": "Liên kết quốc tế - Chất lượng cao"
+    },
+    "An toàn thông tin": {
+        "major_name": "An toàn thông tin",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "AN TOÀN THÔNG TIN": {
+        "major_name": "An toàn thông tin",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "an toàn thông tin": {
+        "major_name": "An toàn thông tin",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "AN TOAN THONG TIN": {
+        "major_name": "An toàn thông tin",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "an toan thong tin": {
+        "major_name": "An toàn thông tin",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "ANTOANTHONGTIN": {
+        "major_name": "An toàn thông tin",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "antoanthongtin": {
+        "major_name": "An toàn thông tin",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "ATTT": {
+        "major_name": "An toàn thông tin",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "attt": {
+        "major_name": "An toàn thông tin",
+        "industry_group": "Công nghệ thông tin"
+    },
+    "Công nghệ ô tô": {
+        "major_name": "Công nghệ ô tô",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "CÔNG NGHỆ Ô TÔ": {
+        "major_name": "Công nghệ ô tô",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "công nghệ ô tô": {
+        "major_name": "Công nghệ ô tô",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "CONG NGHE O TO": {
+        "major_name": "Công nghệ ô tô",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "cong nghe o to": {
+        "major_name": "Công nghệ ô tô",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "CONGNGHEOTO": {
+        "major_name": "Công nghệ ô tô",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "congngheoto": {
+        "major_name": "Công nghệ ô tô",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "CNÔT": {
+        "major_name": "Công nghệ ô tô",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "cnôt": {
+        "major_name": "Công nghệ ô tô",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "CNOT": {
+        "major_name": "Công nghệ ô tô",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "cnot": {
+        "major_name": "Công nghệ ô tô",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "Kỹ thuật điện, điện tử": {
+        "major_name": "Kỹ thuật điện, điện tử",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "KỸ THUẬT ĐIỆN, ĐIỆN TỬ": {
+        "major_name": "Kỹ thuật điện, điện tử",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "kỹ thuật điện, điện tử": {
+        "major_name": "Kỹ thuật điện, điện tử",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "KY THUAT DIEN, DIEN TU": {
+        "major_name": "Kỹ thuật điện, điện tử",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "ky thuat dien, dien tu": {
+        "major_name": "Kỹ thuật điện, điện tử",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "KYTHUATDIEN,DIENTU": {
+        "major_name": "Kỹ thuật điện, điện tử",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "kythuatdien,dientu": {
+        "major_name": "Kỹ thuật điện, điện tử",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "KTĐĐT": {
+        "major_name": "Kỹ thuật điện, điện tử",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "ktđđt": {
+        "major_name": "Kỹ thuật điện, điện tử",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "KTDDT": {
+        "major_name": "Kỹ thuật điện, điện tử",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "ktddt": {
+        "major_name": "Kỹ thuật điện, điện tử",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "Điện tử - viễn thông": {
+        "major_name": "Điện tử - viễn thông",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "ĐIỆN TỬ - VIỄN THÔNG": {
+        "major_name": "Điện tử - viễn thông",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "điện tử - viễn thông": {
+        "major_name": "Điện tử - viễn thông",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "DIEN TU - VIEN THONG": {
+        "major_name": "Điện tử - viễn thông",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "dien tu - vien thong": {
+        "major_name": "Điện tử - viễn thông",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "DIENTU-VIENTHONG": {
+        "major_name": "Điện tử - viễn thông",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "dientu-vienthong": {
+        "major_name": "Điện tử - viễn thông",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "ĐT-VT": {
+        "major_name": "Điện tử - viễn thông",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "đt-vt": {
+        "major_name": "Điện tử - viễn thông",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "DT-VT": {
+        "major_name": "Điện tử - viễn thông",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "dt-vt": {
+        "major_name": "Điện tử - viễn thông",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "Vi mạch bán dẫn": {
+        "major_name": "Vi mạch bán dẫn",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "VI MẠCH BÁN DẪN": {
+        "major_name": "Vi mạch bán dẫn",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "vi mạch bán dẫn": {
+        "major_name": "Vi mạch bán dẫn",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "VI MACH BAN DAN": {
+        "major_name": "Vi mạch bán dẫn",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "vi mach ban dan": {
+        "major_name": "Vi mạch bán dẫn",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "VIMACHBANDAN": {
+        "major_name": "Vi mạch bán dẫn",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "vimachbandan": {
+        "major_name": "Vi mạch bán dẫn",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "VMBD": {
+        "major_name": "Vi mạch bán dẫn",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "vmbd": {
+        "major_name": "Vi mạch bán dẫn",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "Tự động hóa": {
+        "major_name": "Tự động hóa",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "TỰ ĐỘNG HÓA": {
+        "major_name": "Tự động hóa",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "tự động hóa": {
+        "major_name": "Tự động hóa",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "TU DONG HOA": {
+        "major_name": "Tự động hóa",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "tu dong hoa": {
+        "major_name": "Tự động hóa",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "TUDONGHOA": {
+        "major_name": "Tự động hóa",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "tudonghoa": {
+        "major_name": "Tự động hóa",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "TĐH": {
+        "major_name": "Tự động hóa",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "tđh": {
+        "major_name": "Tự động hóa",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "TDH": {
+        "major_name": "Tự động hóa",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "tdh": {
+        "major_name": "Tự động hóa",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "Cơ điện tử": {
+        "major_name": "Cơ điện tử",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "CƠ ĐIỆN TỬ": {
+        "major_name": "Cơ điện tử",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "cơ điện tử": {
+        "major_name": "Cơ điện tử",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "CO DIEN TU": {
+        "major_name": "Cơ điện tử",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "co dien tu": {
+        "major_name": "Cơ điện tử",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "CODIENTU": {
+        "major_name": "Cơ điện tử",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "codientu": {
+        "major_name": "Cơ điện tử",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "CĐT": {
+        "major_name": "Cơ điện tử",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "cđt": {
+        "major_name": "Cơ điện tử",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "CDT": {
+        "major_name": "Cơ điện tử",
+        "industry_group": "Kỹ thuật công nghệ số"
+    },
+    "cdt": {
+        "major_name": "Cơ điện tử",
+        "industry_group": "Kỹ thuật công nghệ số"
+    }
+}

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <title>Tư vấn tuyển sinh ICTU</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Chatbot tư vấn tuyển sinh Trường Đại học Công nghệ Thông tin và Truyền thông Thái Nguyên" />
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" type="text/css" href="static/css/style.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="header-left">
+        <img src="static/img/logo.png" alt="ICTU Logo" class="header-logo">
+        <h1 class="header-title">Tư vấn tuyển sinh ICTU</h1>
+      </div>
+      <div class="header-right">
+        <nav class="header-nav">
+          <a href="#" class="nav-item">Trang chủ</a>
+          <a href="#" class="nav-item">Giới thiệu</a>
+          <a href="#" class="nav-item">Tuyển sinh</a>
+          <a href="#" class="nav-item">Liên hệ</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="container">
+      <!-- Chatbot Widget -->
+      <div class="widget">
+        <div class="chat_header">
+          <div class="chat_header_left">
+            <span class="chat_header_title">Tư vấn tuyển sinh ICTU</span>
+          </div>
+          <div class="chat_header_right">
+            <button class="minimize-button">
+              <svg width="20" height="2" viewBox="0 0 20 2" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M1 1H19" stroke="white" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </button>
+            <button class="maximize-button">
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M2 2H12V12" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M2 12L12 2" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <button class="close-button">
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                <path d="M11 1L1 11M1 1L11 11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Chat Messages -->
+        <div class="chats" id="chats">
+          <div class="message-container">
+          </div>
+        </div>
+
+        <!-- Input Area -->
+        <div class="keypad">
+          <textarea
+            id="userInput"
+            placeholder="Nhập câu hỏi của bạn vào đây..."
+            class="usrInput"
+            rows="1"
+          ></textarea>
+          <div id="sendButton">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M22 2L11 13" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M22 2L15 22L11 13L2 9L22 2Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Chat Toggle Button -->
+      <button class="chat-toggle">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="toggle-default">
+          <path d="M21 11.5C21 16.75 16.75 21 11.5 21C6.25 21 2 16.75 2 11.5C2 6.25 6.25 2 11.5 2" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M22 2L15 9M15 2L22 9" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="toggle-close">
+          <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 13.5997 2.37562 15.1116 3.04346 16.4525C3.22094 16.8088 3.28001 17.2161 3.17712 17.6006L2.5 21L5.89943 20.3229C6.28392 20.22 6.69121 20.2791 7.04753 20.4565C8.38842 21.1244 9.90034 21.5 11.5 21.5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script type="text/javascript" src="static/js/script.js"></script>
+  </body>
+</html>

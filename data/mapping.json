@@ -1,0 +1,450 @@
+{
+    "Thiết kế đồ họa": {
+        "major_name": "Thiết kế đồ họa",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí",
+        "aliases": [
+            "Thiết kế đồ họa",
+            "THIẾT KẾ ĐỒ HỌA",
+            "thiết kế đồ họa",
+            "THIET KE DO HOA",
+            "thiet ke do hoa",
+            "THIETKEDOHOA",
+            "thietkedohoa",
+            "TKĐH",
+            "tkđh",
+            "TKDH",
+            "tkdh"
+        ]
+    },
+    "Quản trị kinh doanh số": {
+        "major_name": "Quản trị kinh doanh số",
+        "industry_group": "Kinh tế - Quản trị số",
+        "aliases": [
+            "Quản trị kinh doanh số",
+            "QUẢN TRỊ KINH DOANH SỐ",
+            "quản trị kinh doanh số",
+            "QUAN TRI KINH DOANH SO",
+            "quan tri kinh doanh so",
+            "QUANTRIKINHDOANHSO",
+            "quantrikinhdoanhso",
+            "QTKDS",
+            "qtkds"
+        ]
+    },
+    "Truyền thông đa phương tiện": {
+        "major_name": "Truyền thông đa phương tiện",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí",
+        "aliases": [
+            "Truyền thông đa phương tiện",
+            "TRUYỀN THÔNG ĐA PHƯƠNG TIỆN",
+            "truyền thông đa phương tiện",
+            "TRUYEN THONG DA PHUONG TIEN",
+            "truyen thong da phuong tien",
+            "TRUYENTHONGDAPHUONGTIEN",
+            "truyenthongdaphuongtien",
+            "TTĐPT",
+            "ttđpt",
+            "TTDPT",
+            "ttdpt"
+        ]
+    },
+    "Công nghệ truyền thông": {
+        "major_name": "Công nghệ truyền thông",
+        "industry_group": "Mỹ thuật - Truyền thông báo chí",
+        "aliases": [
+            "Công nghệ truyền thông",
+            "CÔNG NGHỆ TRUYỀN THÔNG",
+            "công nghệ truyền thông",
+            "CONG NGHE TRUYEN THONG",
+            "cong nghe truyen thong",
+            "CONGNGHETRUYENTHONG",
+            "congnghetruyenthong",
+            "truyền thông",
+            "Truyền thông",
+            "cn truyền thông",
+            "cntthông"
+        ]
+    },
+    "Thương mại điện tử": {
+        "major_name": "Thương mại điện tử",
+        "industry_group": "Kinh tế - Quản trị số",
+        "aliases": [
+            "Thương mại điện tử",
+            "THƯƠNG MẠI ĐIỆN TỬ",
+            "thương mại điện tử",
+            "THUONG MAI DIEN TU",
+            "thuong mai dien tu",
+            "thuong mai",
+            "thương mại",
+            "điện tử",
+            "THUONGMAIDIENTU",
+            "thuongmaidientu",
+            "TMĐT",
+            "tmđt",
+            "TMDT",
+            "tmdt"
+        ]
+    },
+    "Marketing số": {
+        "major_name": "Marketing số",
+        "industry_group": "Kinh tế - Quản trị số",
+        "aliases": [
+            "Marketing số",
+            "MARKETING SỐ",
+            "marketing số",
+            "MARKETING SO",
+            "marketing so",
+            "MARKETINGSO",
+            "marketingso",
+            "MARKETING",
+            "marketing",
+            "MS",
+            "ms"
+        ]
+    },
+    "Quản lý logistics và chuỗi cung ứng": {
+        "major_name": "Quản lý logistics và chuỗi cung ứng",
+        "industry_group": "Kinh tế - Quản trị số",
+        "aliases": [
+            "Quản lý logistics và chuỗi cung ứng",
+            "QUẢN LÝ LOGISTICS VÀ CHUỖI CUNG ỨNG",
+            "quản lý logistics và chuỗi cung ứng",
+            "QUAN LY LOGISTICS VA CHUOI CUNG UNG",
+            "quan ly logistics va chuoi cung ung",
+            "QUANLYLOGISTICSVACHUOICUNGUNG",
+            "quanlylogisticsvachuoicungung",
+            "QLLVCCỨ",
+            "qllvccứ",
+            "QLLVCCU",
+            "quản lý logistics",
+            "ngành quản lý",
+            "nganh quan ly logistic",
+            "quản lý logistics",
+            "chuỗi cung ứng",
+            "chuoi cung ung",
+            "logistic",
+            "qllvccu"
+        ]
+    },
+    "Quản trị văn phòng": {
+        "major_name": "Quản trị văn phòng",
+        "industry_group": "Kinh tế - Quản trị số",
+        "aliases": [
+            "Quản trị văn phòng",
+            "QUẢN TRỊ VĂN PHÒNG",
+            "quản trị văn phòng",
+            "QUAN TRI VAN PHONG",
+            "quan tri van phong",
+            "QUANTRIVANPHONG",
+            "quantrivanphong",
+            "QTVP",
+            "qtvp"
+        ]
+    },
+    "Khoa học máy tính (AI & Big Data)": {
+        "major_name": "Khoa học máy tính (AI & Big Data)",
+        "industry_group": "Công nghệ thông tin",
+        "aliases": [
+            "Khoa học máy tính",
+            "KHOA HỌC MÁY TÍNH",
+            "khoa học máy tính",
+            "KHOA HOC MAY TINH",
+            "khoa hoc may tinh",
+            "KHOAHOCMAYTINH",
+            "khoahocmaytinh",
+            "KHMT",
+            "khmt",
+            "AI",
+            "BIG DATA",
+            "bigdata",
+            "ai va bigdata",
+            "AIBIGDATA",
+            "Ai BigData",
+            "ai big data",
+            "AI BIGDATA",
+            "ai bigdata"
+        ]
+    },
+    "Mạng máy tính và truyền thông dữ liệu": {
+        "major_name": "Mạng máy tính và truyền thông dữ liệu",
+        "industry_group": "Công nghệ thông tin",
+        "aliases": [
+            "Mạng máy tính và truyền thông dữ liệu",
+            "MẠNG MÁY TÍNH VÀ TRUYỀN THÔNG DỮ LIỆU",
+            "mạng máy tính và truyền thông dữ liệu",
+            "MANG MAY TINH VA TRUYEN THONG DU LIEU",
+            "mang may tinh va truyen thong du lieu",
+            "MANGMAYTINHVATRUYENTHONGDULIEU",
+            "mangmaytinhvatruyenthongdulieu",
+            "MMTVTTDL",
+            "mmtvttdl"
+        ]
+    },
+    "Kỹ thuật phần mềm liên kết quốc tế - KNU": {
+        "major_name": "Kỹ thuật phần mềm liên kết quốc tế - KNU",
+        "industry_group": "Liên kết quốc tế - Chất lượng cao",
+        "aliases": [
+            "Kỹ thuật phần mềm liên kết quốc tế - KNU",
+            "KỸ THUẬT PHẦN MỀM LIÊN KẾT QUỐC TẾ - KNU",
+            "kỹ thuật phần mềm liên kết quốc tế - knu",
+            "KY THUAT PHAN MEM LIEN KET QUOC TE - KNU",
+            "ky thuat phan mem lien ket quoc te - knu",
+            "KYTHUATPHANMEMLIENKETQUOCTE-KNU",
+            "kythuatphanmemlienketquocte-knu",
+            "KTPMLKQT-K",
+            "ktpmlkqt-k"
+        ]
+    },
+    "Hệ thống thông tin": {
+        "major_name": "Hệ thống thông tin",
+        "industry_group": "Công nghệ thông tin",
+        "aliases": [
+            "Hệ thống thông tin",
+            "HỆ THỐNG THÔNG TIN",
+            "hệ thống thông tin",
+            "HE THONG THONG TIN",
+            "he thong thong tin",
+            "HETHONGTHONGTIN",
+            "hethongthongtin",
+            "HTTT",
+            "httt"
+        ]
+    },
+    "Kỹ thuật máy tính": {
+        "major_name": "Kỹ thuật máy tính",
+        "industry_group": "Công nghệ thông tin",
+        "aliases": [
+            "Kỹ thuật máy tính",
+            "KỸ THUẬT MÁY TÍNH",
+            "kỹ thuật máy tính",
+            "KY THUAT MAY TINH",
+            "ky thuat may tinh",
+            "KYTHUATMAYTINH",
+            "kythuatmaytinh",
+            "KTMT",
+            "ktmt"
+        ]
+    },
+    "Kỹ thuật phần mềm": {
+        "major_name": "Kỹ thuật phần mềm",
+        "industry_group": "Công nghệ thông tin",
+        "aliases": [
+            "Kỹ thuật phần mềm",
+            "KỸ THUẬT PHẦN MỀM",
+            "kỹ thuật phần mềm",
+            "KY THUAT PHAN MEM",
+            "ky thuat phan mem",
+            "KYTHUATPHANMEM",
+            "kythuatphanmem",
+            "KTPM",
+            "ktpm"
+        ]
+    },
+    "Công nghệ thông tin": {
+        "major_name": "Công nghệ thông tin",
+        "industry_group": "Công nghệ thông tin",
+        "aliases": [
+            "Công nghệ thông tin",
+            "CÔNG NGHỆ THÔNG TIN",
+            "công nghệ thông tin",
+            "CONG NGHE THONG TIN",
+            "cong nghe thong tin",
+            "CONGNGHETHONGTIN",
+            "congnghethongtin",
+            "cntt",
+            "congnghe thong tin",
+            "ngành cntt",
+            "nganh cntt",
+            "CNTT"
+        ]
+    },
+    "Công nghệ thông tin chất lượng cao": {
+        "major_name": "Công nghệ thông tin chất lượng cao",
+        "industry_group": "Liên kết quốc tế - Chất lượng cao",
+        "aliases": [
+            "Công nghệ thông tin chất lượng cao",
+            "CÔNG NGHỆ THÔNG TIN CHẤT LƯỢNG CAO",
+            "công nghệ thông tin chất lượng cao",
+            "CONG NGHE THONG TIN CHAT LUONG CAO",
+            "cong nghe thong tin chat luong cao",
+            "CONGNGHETHONGTINCHATLUONGCAO",
+            "congnghethongtinchatluongcao",
+            "CNTTCLC",
+            "cnttclc",
+            "CNTT CLC",
+            "cntt clc",
+            "ngành cntt clc",
+            "nganh cntt clc",
+            "ngành cnttclc",
+            "nganh cnttclc",
+            "clc",
+            "cộng nghệ chất lượng cao"
+        ]
+    },
+    "Công nghệ thông tin quốc tế": {
+        "major_name": "Công nghệ thông tin quốc tế",
+        "industry_group": "Liên kết quốc tế - Chất lượng cao",
+        "aliases": [
+            "Công nghệ thông tin quốc tế",
+            "CÔNG NGHỆ THÔNG TIN QUỐC TẾ",
+            "công nghệ thông tin quốc tế",
+            "CONG NGHE THONG TIN QUOC TE",
+            "cong nghe thong tin quoc te",
+            "CONGNGHETHONGTINQUOCTE",
+            "congnghethongtinquocte",
+            "CNTTQT",
+            "cnttqt",            
+            "QT",
+            "qt",
+            "CNTT QT",
+            "cntt qt",
+            "CNTT QT",
+            "cntt quoc te",
+            "cntt quốc tế",
+            "công nghệ quốc tế",
+            "cong nghe quoc te"
+            
+        ]
+    },
+    "An toàn thông tin": {
+        "major_name": "An toàn thông tin",
+        "industry_group": "Công nghệ thông tin",
+        "aliases": [
+            "An toàn thông tin",
+            "AN TOÀN THÔNG TIN",
+            "an toàn thông tin",
+            "AN TOAN THONG TIN",
+            "an toan thong tin",
+            "ANTOANTHONGTIN",
+            "antoanthongtin",
+            "ATTT",
+            "ngành attt",
+            "nganh attt",
+            "attt"
+        ]
+    },
+    "Công nghệ ô tô": {
+        "major_name": "Công nghệ ô tô",
+        "industry_group": "Kỹ thuật công nghệ số",
+        "aliases": [
+            "Công nghệ ô tô",
+            "CÔNG NGHỆ Ô TÔ",
+            "công nghệ ô tô",
+            "CONG NGHE O TO",
+            "cong nghe o to",
+            "CONGNGHEOTO",
+            "congngheoto",
+            "ô tô",
+            "o to",
+            "CNÔT",
+            "cnôt",
+            "CNOT",
+            "cnot"
+        ]
+    },
+    "Kỹ thuật điện, điện tử": {
+        "major_name": "Kỹ thuật điện, điện tử",
+        "industry_group": "Kỹ thuật công nghệ số",
+        "aliases": [
+            "Kỹ thuật điện, điện tử",
+            "KỸ THUẬT ĐIỆN, ĐIỆN TỬ",
+            "kỹ thuật điện, điện tử",
+            "Kỹ thuật điện",
+            "KỸ THUẬT ĐIỆN",
+            "kỹ thuật điện",
+            "KY THUAT DIEN, DIEN TU",
+            "ky thuat dien, dien tu",
+            "KY THUAT DIEN",
+            "ky thuat dien",
+            "KYTHUATDIEN,DIENTU",
+            "kythuatdien,dientu",
+            "KTĐĐT",
+            "ktđđt",
+            "KTDDT",
+            "KTĐ",
+            "ktđ",
+            "KTD",
+            "ktd",
+            "ktddt"
+        ]
+    },
+    "Điện tử - viễn thông": {
+        "major_name": "Điện tử - viễn thông",
+        "industry_group": "Kỹ thuật công nghệ số",
+        "aliases": [
+            "Điện tử - viễn thông",
+            "ĐIỆN TỬ - VIỄN THÔNG",
+            "điện tử - viễn thông",
+            "DIEN TU - VIEN THONG",
+            "dien tu - vien thong",
+            "DIENTU-VIENTHONG",
+            "dientu-vienthong",
+            "Điện tử viễn thông",
+            "ĐIỆN TỬ VIỄN THÔNG",
+            "điện tử viễn thông",
+            "DIEN TU VIEN THONG",
+            "dien tu vien thong",
+            "DIENTUVIENTHONG",
+            "dientuvienthong",
+            "ĐT-VT",
+            "đt-vt",
+            "DT-VT",
+            "dt-vt",
+            "ĐTVT",
+            "đtvt",
+            "DTVT",
+            "Dtvt",
+            "dtvt"
+        ]
+    },
+    "Vi mạch bán dẫn": {
+        "major_name": "Vi mạch bán dẫn",
+        "industry_group": "Kỹ thuật công nghệ số",
+        "aliases": [
+            "Vi mạch bán dẫn",
+            "VI MẠCH BÁN DẪN",
+            "vi mạch bán dẫn",
+            "VI MACH BAN DAN",
+            "vi mach ban dan",
+            "vi  mach ban dan",
+            "VIMACHBANDAN",
+            "vimachbandan",
+            "VMBD",
+            "vmbd"
+        ]
+    },
+    "Tự động hóa": {
+        "major_name": "Tự động hóa",
+        "industry_group": "Kỹ thuật công nghệ số",
+        "aliases": [
+            "Tự động hóa",
+            "TỰ ĐỘNG HÓA",
+            "tự động hóa",
+            "TU DONG HOA",
+            "tu dong hoa",
+            "TUDONGHOA",
+            "tudonghoa",
+            "TĐH",
+            "tđh",
+            "TDH",
+            "tdh"
+        ]
+    },
+    "Cơ điện tử": {
+        "major_name": "Cơ điện tử",
+        "industry_group": "Kỹ thuật công nghệ số",
+        "aliases": [
+            "Cơ điện tử",
+            "CƠ ĐIỆN TỬ",
+            "cơ điện tử",
+            "CO DIEN TU",
+            "co dien tu",
+            "CODIENTU",
+            "codientu",
+            "CĐT",
+            "cđt",
+            "CDT",
+            "cdt"
+        ]
+    }
+}

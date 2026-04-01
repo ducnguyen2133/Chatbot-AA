@@ -1,0 +1,284 @@
+version: "3.1"
+
+stories:
+
+- story: tư vấn 1
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: ask_major_course_code
+  - action: action_ask_major_course_code
+  - intent: ask_major_name
+  - action: action_ask_major_name
+  - intent: ask_major_type_edu
+  - action: action_ask_major_type_edu
+  - intent: ask_major_point
+  - action: action_ask_major_point
+  - intent: ask_major_career
+  - action: action_ask_major_career
+  - intent: ask_major_tuition
+  - action: action_ask_major_tuition
+  
+- story: Hỏi mã ngành
+  steps:
+  - intent: ask_major_course_code
+  - action: action_ask_major_course_code
+
+- story: Hỏi tên ngành
+  steps:
+  - intent: ask_major_name
+  - action: action_ask_major_name
+
+- story: Hỏi nhóm ngành
+  steps:
+  - intent: ask_major_industry_group
+  - action: action_ask_major_industry_group
+
+- story: Hỏi hệ đào tạo
+  steps:
+  - intent: ask_major_type_edu
+  - action: action_ask_major_type_edu
+
+- story: Hỏi điểm chuẩn
+  steps:
+  - intent: ask_major_point
+  - action: action_ask_major_point
+
+- story: Hỏi cơ hội nghề nghiệp
+  steps:
+  - intent: ask_major_career
+  - action: action_ask_major_career
+
+- story: Hỏi học phí
+  steps:
+  - intent: ask_major_tuition
+  - action: action_ask_major_tuition
+
+- story: Hỏi khối xét tuyển
+  steps:
+  - intent: ask_major_subject_group
+  - action: action_ask_major_subject_group
+
+- story: Hỏi chỉ tiêu tuyển sinh
+  steps:
+  - intent: ask_major_criteria
+  - action: action_ask_major_criteria
+
+- story: Hỏi link ngành
+  steps:
+  - intent: ask_major_link_major
+  - action: action_ask_major_link_major
+
+- story: Hỏi thông tin chi tiết về ngành
+  steps:
+  - intent: ask_major_info
+  - action: action_ask_major_info
+
+- story: Hỏi danh sách ngành theo điểm chuẩn
+  steps:
+  - intent: ask_major_name_list_by_point
+  - action: action_ask_major_name_list_by_point
+
+- story: Hỏi danh sách ngành theo khối xét tuyển
+  steps:
+  - intent: ask_major_name_list_by_subject_group
+  - action: action_ask_major_name_list_by_subject_group
+
+- story: Hỏi thông tin ngành và học phí
+  steps:
+  - intent: ask_major_info
+  - action: action_ask_major_info
+  - intent: ask_major_tuition
+  - action: action_ask_major_tuition
+
+- story: Hỏi điểm chuẩn và cơ hội nghề nghiệp
+  steps:
+  - intent: ask_major_point
+  - action: action_ask_major_point
+  - intent: ask_major_career
+  - action: action_ask_major_career
+
+- story: Hỏi tổ hợp xét tuyển và chỉ tiêu tuyển sinh
+  steps:
+  - intent: ask_major_subject_group
+  - action: action_ask_major_subject_group
+  - intent: ask_major_criteria
+  - action: action_ask_major_criteria
+
+- story: Người dùng hỏi ngành học và hệ đào tạo
+  steps:
+  - intent: ask_major_name
+  - action: action_ask_major_name
+  - intent: ask_major_type_edu
+  - action: action_ask_major_type_edu
+
+- story: Hỏi danh sách ngành theo điểm và khối
+  steps:
+  - intent: ask_major_name_list_by_subject_group
+  - action: action_ask_major_name_list_by_subject_group
+  - intent: ask_major_name_list_by_point
+  - action: action_ask_major_name_list_by_point
+
+- story: Người dùng hỏi nhiều thông tin liên tiếp
+  steps:
+  - intent: ask_major_info
+  - action: action_ask_major_info
+  - intent: ask_major_point
+  - action: action_ask_major_point
+  - intent: ask_major_career
+  - action: action_ask_major_career
+  - intent: ask_major_tuition
+  - action: action_ask_major_tuition
+  - intent: ask_major_criteria
+  - action: action_ask_major_criteria
+
+- story: Người dùng hỏi link ngành và điểm chuẩn
+  steps:
+  - intent: ask_major_link_major
+  - action: action_ask_major_link_major
+  - intent: ask_major_point
+  - action: action_ask_major_point
+
+- story: Người dùng hỏi thông tin ngành rồi tạm biệt
+  steps:
+  - intent: ask_major_info
+  - action: action_ask_major_info
+  - intent: goodbye
+  - action: action_call_llm
+
+
+- story: Người dùng hỏi về hệ đào tạo, học phí và tổ hợp môn
+  steps:
+  - intent: ask_major_type_edu
+  - action: action_ask_major_type_edu
+  - intent: ask_major_tuition
+  - action: action_ask_major_tuition
+  - intent: ask_major_subject_group
+  - action: action_ask_major_subject_group
+  
+- story: Người dùng hỏi thông tin ngành rồi tạm biệt
+  steps:
+  - intent: ask_major_info
+  - action: action_ask_major_info
+  - intent: goodbye
+  - action: action_call_llm
+
+- story: Người dùng hỏi về hệ đào tạo, học phí và tổ hợp môn
+  steps:
+  - intent: ask_major_type_edu
+  - action: action_ask_major_type_edu
+  - intent: ask_major_tuition
+  - action: action_ask_major_tuition
+  - intent: ask_major_subject_group
+  - action: action_ask_major_subject_group
+
+- story: Người dùng hỏi ngành và yêu cầu link chi tiết
+  steps:
+  - intent: ask_major_name
+  - action: action_ask_major_name
+  - intent: ask_major_link_major
+  - action: action_ask_major_link_major
+
+- story: Người dùng hỏi ngành, điểm chuẩn, và cơ hội nghề nghiệp
+  steps:
+  - intent: ask_major_name
+  - action: action_ask_major_name
+  - intent: ask_major_point
+  - action: action_ask_major_point
+  - intent: ask_major_career
+  - action: action_ask_major_career
+
+- story: Người dùng hỏi nhiều thông tin về ngành sau đó tạm biệt
+  steps:
+  - intent: ask_major_info
+  - action: action_ask_major_info
+  - intent: ask_major_point
+  - action: action_ask_major_point
+  - intent: ask_major_tuition
+  - action: action_ask_major_tuition
+  - intent: goodbye
+  - action: action_call_llm
+
+- story: Người dùng hỏi về nhóm ngành và cơ hội việc làm
+  steps:
+  - intent: ask_major_industry_group
+  - action: action_ask_major_industry_group
+  - intent: ask_major_career
+  - action: action_ask_major_career
+
+- story: Người dùng hỏi khả năng chatbot
+  steps:
+  - intent: ask_ability
+  - action: utter_ask_ability
+  
+- story: Người dùng hỏi ngành và nhóm ngành
+  steps:
+  - intent: ask_major_name
+  - action: action_ask_major_name
+  - intent: ask_major_industry_group
+  - action: action_ask_major_industry_group
+
+- story: Người dùng hỏi nhóm ngành
+  steps:
+  - intent: ask_industry_group
+  - action: action_ask_major_industry_group
+
+- story: Người dùng hỏi ngành
+  steps:
+  - intent: ask_major_name
+  - action: action_ask_major_name
+
+- story: Người dùng hỏi tên trường tư vấn
+  steps:
+  - intent: ask_school_name
+  - action: utter_ask_school_name
+
+- story: Người dùng hỏi tên phương thức xét tuyển
+  steps:
+  - intent: ask_admission_method
+  - action: utter_ask_admission_method
+
+- story: Người dùng mã trường 
+  steps:
+  - intent: ask_school_code
+  - action: utter_ask_school_code
+
+- story: Người dùng thông tin liên hệ
+  steps:
+  - intent: ask_contact_info
+  - action: utter_ask_contact_info
+  
+- story: Người dùng hỏi dkxt
+  steps:
+  - intent: ask_dkxt
+  - action: utter_ask_dkxt
+
+- story: Người dùng hỏi faq 1
+  steps:
+  - intent: ask_faq_1
+  - action: utter_ask_faq_1
+
+- story: Người dùng hỏi faq 2
+  steps:
+  - intent: ask_faq_2
+  - action: utter_ask_faq_2
+
+- story: Người dùng hỏi faq 3
+  steps:
+  - intent: ask_faq_3
+  - action: utter_ask_faq_3
+
+- story: Người dùng hỏi faq 4
+  steps:
+  - intent: ask_faq_4
+  - action: utter_ask_faq_4
+
+- story: Chào hỏi
+  steps:
+  - intent: greet
+  - action: utter_greet
+
+# - story: Người dùng ngoài lề
+#   steps:
+#   - intent: fall_back
+#   - action: action_call_llm

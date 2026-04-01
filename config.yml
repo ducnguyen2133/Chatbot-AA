@@ -1,0 +1,66 @@
+# The config recipe.
+# https://rasa.com/docs/rasa/model-configuration/
+recipe: default.v1
+
+# The assistant project unique identifier
+# This default value must be replaced with a unique assistant name within your deployment
+assistant_id: 20250306-032805-diagonal-column
+
+# Configuration for Rasa NLU.
+# https://rasa.com/docs/rasa/nlu/components/
+language: vi
+
+pipeline:
+  # Tách từ theo khoảng trắng
+  - name: WhitespaceTokenizer
+
+  # Tận dụng regex để nhận diện entity từ lookup và mẫu cụ thể
+  - name: RegexFeaturizer
+
+  # Bổ sung các đặc trưng ngữ pháp cho mô hình
+  - name: LexicalSyntacticFeaturizer
+
+  # Biểu diễn văn bản dưới dạng vector hóa ký tự (char_wb)
+  - name: CountVectorsFeaturizer
+    analyzer: char_wb
+    min_ngram: 1
+    max_ngram: 3
+
+  # Mô hình chính để nhận diện intent và entity theo ngữ cảnh
+  - name: DIETClassifier
+    entity_recognition: True
+    epochs: 100
+    batch_size: [32, 64]
+    learning_rate: 0.001
+    constrain_similarities: true
+    embedding_dimension: 50
+    number_of_transformer_layers: 4
+
+  # Ánh xạ các synonyms về một entity thống nhất
+  - name: EntitySynonymMapper  
+
+  # Xử lý intent `faq` bằng bộ chọn phản hồi
+  - name: ResponseSelector
+    retrieval_intent: faq
+    epochs: 100
+    constrain_similarities: true
+
+  # Cơ chế fallback khi bot không chắc chắn
+  - name: FallbackClassifier
+    threshold: 0.6  # Tăng ngưỡng để bot chỉ phản hồi khi chắc chắn hơn
+    ambiguity_threshold: 0.1
+
+
+policies:
+  - name: AugmentedMemoizationPolicy
+  - name: RulePolicy
+  - name: TEDPolicy
+    confidence_threshold: 0.5
+    max_history: 5  # Giảm xuống nếu hội thoại đơn giản
+    epochs: 100
+    constrain_similarities: true
+
+
+training:
+  logging:
+    level: INFO

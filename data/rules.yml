@@ -1,0 +1,121 @@
+version: "3.1"
+
+rules:
+
+# - rule: Say goodbye anytime the user says goodbye
+#   steps:
+#   - intent: goodbye
+#   - action: utter_goodbye
+
+# - rule: Say 'I am a bot' anytime the user challenges
+#   steps:
+#   - intent: bot_challenge
+#   - action: utter_iamabot
+
+# simple fallback:
+# - rule: Implementation of the simple-Fallback
+#   steps:
+#   - intent: nlu_fallback
+#   - action: action_default_fallback
+
+- rule: Say hi
+  steps:
+  - intent: greet
+  - action: utter_greet
+  
+- rule: Say ability
+  steps:
+  - intent: ask_ability
+  - action: utter_ask_ability
+
+#  1. Trả lời thông tin về ngành học
+- rule: Trả lời thông tin ngành học
+  steps:
+  - intent: ask_major_info
+  - action: action_ask_major_info
+
+#  2. Trả lời mã ngành
+- rule: Trả lời mã ngành
+  steps:
+  - intent: ask_major_course_code
+  - action: action_ask_major_course_code
+
+# 3. Trả lời nhóm ngành của ngành học
+- rule: Trả lời nhóm ngành
+  steps:
+  - intent: ask_major_industry_group
+  - action: action_ask_major_industry_group
+
+# 4. Trả lời hệ đào tạo của ngành
+- rule: Trả lời hệ đào tạo ngành học
+  steps:
+  - intent: ask_major_type_edu
+  - action: action_ask_major_type_edu
+
+# 5. Trả lời điểm 
+- rule: Trả lời điểm chuẩn xét học bạ
+  steps:
+  - intent: ask_major_point_transcript
+  - action: action_ask_major_point_transcript
+
+# 5. Trả lời điểm 
+- rule: Trả lời điểm chuẩn thi THPT
+  steps:
+  - intent: ask_major_point
+  - action: action_ask_major_point
+
+# 6. Trả lời cơ hội nghề nghiệp
+- rule: Trả lời cơ hội nghề nghiệp
+  steps:
+  - intent: ask_major_career
+  - action: action_ask_major_career
+
+# 7. Trả lời học phí ngành học
+- rule: Trả lời học phí ngành học
+  steps:
+  - intent: ask_major_tuition
+  - action: action_ask_major_tuition
+
+# 8. Trả lời khối xét tuyển ngành học
+- rule: Trả lời khối xét tuyển
+  steps:
+  - intent: ask_major_subject_group
+  - action: action_ask_major_subject_group
+
+# 9. Trả lời chỉ tiêu tuyển sinh ngành học
+- rule: Trả lời chỉ tiêu tuyển sinh
+  steps:
+  - intent: ask_major_criteria
+  - action: action_ask_major_criteria
+
+# 10. Trả lời link tham khảo ngành học
+- rule: Trả lời link tham khảo ngành học
+  steps:
+  - intent: ask_major_link_major
+  - action: action_ask_major_link_major
+
+# 11. Liệt kê danh sách ngành theo điểm chuẩn
+- rule: Trả lời danh sách ngành theo điểm chuẩn
+  steps:
+  - intent: ask_major_name_list_by_point
+  - action: action_ask_major_name_list_by_point
+
+# 12. Liệt kê danh sách ngành theo khối xét tuyển
+- rule: Trả lời danh sách ngành theo khối xét tuyển
+  steps:
+  - intent: ask_major_name_list_by_subject_group
+  - action: action_ask_major_name_list_by_subject_group
+
+# 11. Liệt kê danh sách ngành theo điểm chuẩn
+- rule: Trả lời danh sách ngành theo điểm chuẩn
+  steps:
+  - intent: ask_major_name_list_by_point
+  - action: action_ask_major_name_list_by_point
+
+
+# - rule: Xử lý fallback khi không nhận diện được intent
+#   steps:
+#   - intent: nlu_fallback
+#   - action: action_call_llm
+
+
